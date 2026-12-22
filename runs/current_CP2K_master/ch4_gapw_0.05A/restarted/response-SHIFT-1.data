@@ -1,0 +1,71 @@
+ Shielding atom at atomic positions. # tensors printed      5                    
+     1C  C          0.062963      -0.014951      -0.068846
+ SIGMA from SOFT J
+  XX =    -2.4605  XY =     1.9506  XZ =    -0.1170
+  YX =     2.2277  YY =    -0.9015  YZ =    -0.8504
+  ZX =    -0.6077  ZY =    -1.2334  ZZ =    -0.6380
+ SIGMA from LOCAL J
+  XX =   181.5988  XY =     0.4495  XZ =     0.4923
+  YX =     0.6427  YY =   181.9587  YZ =     0.0240
+  ZX =    -0.3599  ZY =    -0.7208  ZZ =   182.6947
+ SIGMA TOTAL
+  XX =   179.7196  XY =     2.4079  XZ =     0.3737
+  YX =     2.8777  YY =   181.6593  YZ =    -0.8494
+  ZX =    -0.9582  ZY =    -1.9678  ZZ =   182.6501
+  ISOTROPY =     181.3430  ANISOTROPY =       4.7114
+     2H  H          1.243573       1.264781       1.166027
+ SIGMA from SOFT J
+  XX =    13.8731  XY =    -1.5675  XZ =    -1.6364
+  YX =    -1.5237  YY =    13.6838  YZ =    -1.8611
+  ZX =    -1.4364  ZY =    -1.7626  ZZ =    12.8819
+ SIGMA from LOCAL J
+  XX =    18.3628  XY =     0.9208  XZ =     0.9118
+  YX =     0.9597  YY =    18.5328  YZ =     1.0380
+  ZX =     0.9265  ZY =     1.0145  ZZ =    18.4867
+ SIGMA TOTAL
+  XX =    32.8172  XY =    -0.6388  XZ =    -0.7262
+  YX =    -0.5567  YY =    32.8188  YZ =    -0.8462
+  ZX =    -0.5005  ZY =    -0.7616  ZZ =    31.9620
+  ISOTROPY =      32.5326  ANISOTROPY =       1.3663
+     3H  H         -1.254189      -1.259397       1.202011
+ SIGMA from SOFT J
+  XX =    12.9009  XY =    -1.7128  XZ =     1.8908
+  YX =    -1.9461  YY =    13.1778  YZ =     1.7072
+  ZX =     1.7363  ZY =     1.3519  ZZ =    13.3457
+ SIGMA from LOCAL J
+  XX =    17.8594  XY =     0.7941  XZ =    -0.8113
+  YX =     0.7883  YY =    17.7530  YZ =    -0.8154
+  ZX =    -0.8171  ZY =    -0.8286  ZZ =    17.8224
+ SIGMA TOTAL
+  XX =    31.3416  XY =    -0.9109  XZ =     1.0779
+  YX =    -1.1505  YY =    31.5330  YZ =     0.8688
+  ZX =     0.9287  ZY =     0.5097  ZZ =    31.7613
+  ISOTROPY =      31.5453  ANISOTROPY =       1.6032
+     4H  H         -1.237235       1.113380      -1.162343
+ SIGMA from SOFT J
+  XX =    13.8294  XY =     1.9888  XZ =    -1.8244
+  YX =     2.0344  YY =    14.4617  YZ =     1.0726
+  ZX =    -1.3802  ZY =     1.0880  ZZ =    14.6879
+ SIGMA from LOCAL J
+  XX =    19.6771  XY =    -1.2131  XZ =     1.1714
+  YX =    -1.2881  YY =    19.2834  YZ =    -1.1063
+  ZX =     1.2666  ZY =    -1.1140  ZZ =    19.1711
+ SIGMA TOTAL
+  XX =    34.0878  XY =     0.7836  XZ =    -0.6547
+  YX =     0.7536  YY =    34.3473  YZ =    -0.0566
+  ZX =    -0.1042  ZY =    -0.0396  ZZ =    34.4523
+  ISOTROPY =      34.2958  ANISOTROPY =       1.2405
+     5H  H          1.267017      -1.152165      -1.230594
+ SIGMA from SOFT J
+  XX =    14.4045  XY =     1.8990  XZ =     1.5016
+  YX =     1.9554  YY =    14.6503  YZ =    -2.0093
+  ZX =     1.4430  ZY =    -1.3795  ZZ =    14.7752
+ SIGMA from LOCAL J
+  XX =    19.5549  XY =    -1.2162  XZ =    -1.2477
+  YX =    -1.2616  YY =    19.4111  YZ =     1.2172
+  ZX =    -1.3184  ZY =     1.2517  ZZ =    19.4280
+ SIGMA TOTAL
+  XX =    34.5407  XY =     0.6907  XZ =     0.2522
+  YX =     0.7011  YY =    34.6636  YZ =    -0.8150
+  ZX =     0.1340  ZY =    -0.1414  ZZ =    34.7964
+  ISOTROPY =      34.6669  ANISOTROPY =       1.1097

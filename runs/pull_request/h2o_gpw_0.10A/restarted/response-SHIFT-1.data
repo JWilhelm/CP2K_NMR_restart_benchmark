@@ -1,0 +1,19 @@
+ Shielding atom at atomic positions. # tensors printed      3                    
+     1O  O         -0.086340      -0.159252      -0.053804
+ SIGMA TOTAL
+  XX =   -36.0130  XY =    -2.5903  XZ =    -1.5258
+  YX =    -2.3789  YY =   -65.2119  YZ =    -6.2490
+  ZX =    -1.4619  ZY =    -6.1102  ZZ =   -16.0554
+  ISOTROPY =     -39.0934  ANISOTROPY =      35.8051
+     2H  H          1.384265       1.117726       0.182931
+ SIGMA TOTAL
+  XX =    24.8380  XY =     2.5974  XZ =     0.6763
+  YX =     2.2202  YY =    21.4471  YZ =     0.5143
+  ZX =     0.6248  ZY =     0.5284  ZZ =    18.2818
+  ISOTROPY =      21.5223  ANISOTROPY =       6.9760
+     3H  H         -1.413232       1.289101       0.048876
+ SIGMA TOTAL
+  XX =    24.2286  XY =    -2.9211  XZ =    -0.0255
+  YX =    -2.5831  YY =    22.1129  YZ =     0.3281
+  ZX =     0.0208  ZY =     0.3054  ZZ =    18.2308
+  ISOTROPY =      21.5241  ANISOTROPY =       6.8987

@@ -1,0 +1,1065 @@
+  jatom           2 tr(P*fc)=  0.83998340166607877     
+  jatom           2           1 tr(P*efg)=  0.47821202411018998     
+  jatom           2           2 tr(P*efg)=  0.80793545786737120     
+  jatom           2           3 tr(P*efg)=   4.6800625920926833E-002
+  jatom           2           4 tr(P*efg)=   7.0055147535384887E-002
+  jatom           2           5 tr(P*efg)=   3.5870966880177386E-002
+  jatom           2           6 tr(P*efg)= -0.54826717164557492     
+  jatom           3 tr(P*fc)=  0.82134582580220084     
+  jatom           3           1 tr(P*efg)=  0.46785517912428209     
+  jatom           3           2 tr(P*efg)= -0.78074093628341690     
+  jatom           3           3 tr(P*efg)=  -5.2500147547422896E-002
+  jatom           3           4 tr(P*efg)=   6.2761107764372298E-002
+  jatom           3           5 tr(P*efg)=   4.0142750519878659E-002
+  jatom           3           6 tr(P*efg)= -0.53061628688865448     
+  jatom           1 tr(P*fc)=   609.22243998792987     
+  jatom           1           1 tr(P*efg)= -0.64834611576707224     
+  jatom           1           2 tr(P*efg)=   1.6223956196915815E-002
+  jatom           1           3 tr(P*efg)=   6.3966259936196175E-003
+  jatom           1           4 tr(P*efg)= -0.14920370328271554     
+  jatom           1           5 tr(P*efg)=  -5.9199268494598285E-002
+  jatom           1           6 tr(P*efg)=  0.79754981904981381     
+  jatom           3 tr(P*fc)=  0.82134582580220072     
+  jatom           3           1 tr(P*efg)=  0.46785517912428354     
+  jatom           3           2 tr(P*efg)= -0.78074093628341668     
+  jatom           3           3 tr(P*efg)=  -5.2500147547422875E-002
+  jatom           3           4 tr(P*efg)=   6.2761107764370994E-002
+  jatom           3           5 tr(P*efg)=   4.0142750519878645E-002
+  jatom           3           6 tr(P*efg)= -0.53061628688865459     
+  jatom           1 tr(P*fc)=   609.22243998792987     
+  jatom           1           1 tr(P*efg)= -0.64834611576707224     
+  jatom           1           2 tr(P*efg)=   1.6223956196915832E-002
+  jatom           1           3 tr(P*efg)=   6.3966259936196184E-003
+  jatom           1           4 tr(P*efg)= -0.14920370328271554     
+  jatom           1           5 tr(P*efg)=  -5.9199268494598195E-002
+  jatom           1           6 tr(P*efg)=  0.79754981904981381     
+  jatom           2 tr(P*fc)=  0.83998340166607866     
+  jatom           2           1 tr(P*efg)=  0.47821202411018948     
+  jatom           2           2 tr(P*efg)=  0.80793545786737087     
+  jatom           2           3 tr(P*efg)=   4.6800625920926819E-002
+  jatom           2           4 tr(P*efg)=   7.0055147535383985E-002
+  jatom           2           5 tr(P*efg)=   3.5870966880177366E-002
+  jatom           2           6 tr(P*efg)= -0.54826717164557348     
+              x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name                                                   run.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                     EMSL_BASIS_SETS
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                   response
+ GLOBAL| Run type                                                             LR
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             2
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526935252     526935252     526935252     526935252
+ MEMORY| MemFree             267350884     267350884     267350884     267350884
+ MEMORY| Buffers                   176           176           176           176
+ MEMORY| Cached              120912312     120912312     120912312     120912312
+ MEMORY| Slab                 33052764      33052764      33052764      33052764
+ MEMORY| SReclaimable         28487324      28487324      28487324      28487324
+ MEMORY| MemLikelyFree       406413928     406413928     406413928     406413928
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2026)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          3
+                             - Shell sets:                                     8
+                             - Shells:                                        10
+                             - Primitive Cartesian functions:                 19
+                             - Cartesian basis functions:                     19
+                             - Spherical basis functions:                     18
+
+  Maximum angular momentum of the orbital basis functions:                     2
+
+
+ SCF PARAMETERS         Density guess:                                   RESTART
+                        --------------------------------------------------------
+                        max_scf:                                              60
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-07
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       0.00E+00
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        --------------------------------------------------------
+                        Outer loop SCF in use 
+                        No variables optimised in outer loop
+                        eps_scf                                         1.00E-07
+                        max_scf                                                5
+                        No outer loop optimization
+                        step_size                                       5.00E-01
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                         10
+ Number of occupied orbitals:                                                  5
+ Number of molecular orbitals:                                                 5
+
+ Number of orbital functions:                                                 18
+ Number of independent orbital functions:                                     18
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_ALL            : diagonalization, state selective
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  stepsize       :    0.15000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.15E+00    0.0     0.00741677       -76.3857693618 -7.64E+01
+     2 OT DIIS     0.15E+00    0.0     0.00329763       -76.3862192828 -4.50E-04
+     3 OT DIIS     0.15E+00    0.0     0.00173652       -76.3862918744 -7.26E-05
+     4 OT DIIS     0.15E+00    0.0     0.00007374       -76.3863108794 -1.90E-05
+     5 OT DIIS     0.15E+00    0.0     0.00001183       -76.3863109318 -5.24E-08
+     6 OT DIIS     0.15E+00    0.0     0.00000109       -76.3863109332 -1.39E-09
+     7 OT DIIS     0.15E+00    0.0     0.00000014       -76.3863109332 -1.30E-11
+     8 OT DIIS     0.15E+00    0.0     0.00000002       -76.3863109332 -2.88E-12
+
+  *** SCF run converged in     8 steps ***
+
+
+  Electronic density on regular grids:         -8.0138828029        1.9861171971
+  Core density on regular grids:               10.0000000000       -0.0000000000
+  Hard and soft densities (Lebedev):          -14.5016694610      -12.5155528842
+  Total Rho_soft + Rho1_hard - Rho1_soft       -9.9999993797
+  Total charge density (r-space):               0.0000006203
+  Total Rho_soft + Rho0_soft (g-space):        -0.0000009148
+
+  Overlap energy of the core charge distribution:               0.00000007556951
+  Self energy of the core charge distribution:                -75.73106814560732
+  Core Hamiltonian energy:                                     -5.32055763994392
+  Hartree energy:                                              21.76323675483881
+  Exchange-correlation energy:                                 -4.25463983470202
+
+  GAPW| Exc from hard and soft atomic rho1:                    -5.07514051920495
+  GAPW| local Eh = 1 center integrals:                         -7.76814162415929
+
+  Total energy:                                               -76.38631093320919
+
+  outer SCF iter =    1 RMS gradient =   0.16E-07 energy =        -76.3863109332
+  outer SCF loop converged in   1 iterations or    8 steps
+
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -76.386310933209188
+
+  Localization of ground state orbitals before starting linear response calculation
+
+ LOCALIZE| The spread relative to a set of orbitals is computed
+ LOCALIZE| Orbitals to be localized: All orbitals
+ LOCALIZE| If fractional occupation, fully occupied MOs are those 
+           within occupation tolerance of       0.00000001
+ LOCALIZE| Spread defined by the Berry phase operator 
+ LOCALIZE| Optimal unitary transformation generated by Jacobi algorithm
+  
+  Eigenvalues of the occupied subspace spin            1
+ ---------------------------------------------
+     -18.75763995     -0.87995825     -0.43466036     -0.29085825
+      -0.20543087
+ Fermi Energy [eV] :   -5.590058
+    Spread Functional     sum_in -w_i ln(|z_in|^2)    sum_in w_i(1-|z_in|^2)
+                          sum_in w_i(1-|z_in|^2)/n
+    Initial Spread (Berry) :                 9.2950554201        8.0132193640
+                                             1.6026438728
+    Localization by iterative distributed Jacobi rotation
+                      Iteration            Functional         Tolerance   Time 
+    Localization  for spin   1 converged in     18 iterations
+    Spread Functional     sum_in -w_i ln(|z_in|^2)    sum_in w_i(1-|z_in|^2)
+                          sum_in w_i(1-|z_in|^2)/n
+    Total Spread (Berry) :                   6.7430031342        6.1894852158
+                                             1.2378970432
+
+ WANNIER CENTERS for spin  1
+
+                 --------------- Centers ---------------    --- Spreads ---
+    state      1     -0.075943   -0.040034   -0.038874         0.057296
+    state      2      0.714771    0.606997    0.000010         1.692853
+    state      3     -0.875805    0.610449    0.005737         1.723610
+    state      4     -0.074916   -0.366846    0.457431         1.632917
+    state      5     -0.078432   -0.287870   -0.579135         1.636327
+
+ ===============================================================================
+                        START LINRES CALCULATION
+ ===============================================================================
+
+ LINRES| Properties to be calculated:
+                                          Indirect spin-spin coupling constants
+ LINRES|                                                         LOCALIZED PSI0
+ LINRES| Optimization algorithm                             Conjugate Gradients
+ LINRES| Preconditioner                                                FULL_ALL
+ LINRES| EPS                                                            1.0E-10
+ LINRES| MAX_ITER                                                           100
+
+  Total energy ground state:                                 -76.38631093320971
+
+                   *** Start indirect spin-spin coupling Calculation ***
+
+         Inizialization of the ISSC environment
+
+ ISSC| spin-spin coupling computed for                        3 atoms
+ ISSC| fermi_contact: CheckSum = 0.3457048566363800E+06
+ ISSC| pso_x: CheckSum = 0.1438681235716145E+03
+ ISSC| pso_y: CheckSum = 0.1440081964083777E+03
+ ISSC| pso_z: CheckSum = 0.1442688455730592E+03
+ ISSC| efg (3xx-rr)/3: CheckSum = 0.7330946088185073E+02
+ ISSC| efg (3yy-rr)/3: CheckSum = 0.5522843409688060E+02
+ ISSC| efg (3zz-rr)/3: CheckSum = 0.5483633685590916E+02
+ ISSC| efg xy: CheckSum = 0.7315530180354153E+02
+ ISSC| efg xz: CheckSum = 0.5478682966410451E+02
+ ISSC| efg yz: CheckSum = 0.7317154747647487E+02
+ ISSC| all operator: CheckSum = 0.3465214897127119E+06
+         *** Self consistent optimization of the response wavefunctions ***
+
+         Response to the perturbation operator efg_xx
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      1.7862768050        0.00
+        2        PCG       F         0.11E+01      0.1528158904        0.00
+        3        PCG       F         0.57E+00      0.0311192306        0.00
+        4        PCG       F         0.85E+00      0.0044135579        0.01
+        5        PCG       F         0.67E+00      0.0006963866        0.01
+        6        PCG       F         0.66E+00      0.0000826875        0.01
+        7        PCG       F         0.96E+00      0.0000026726        0.01
+        8        PCG       F         0.84E+00      0.0000001926        0.01
+        9        PCG       F         0.12E+01      0.0000000191        0.01
+       10        PCG       F         0.95E+00      0.0000000017        0.01
+       11        PCG       F         0.88E+00      0.0000000000        0.01
+  The linear solver converged in   11 iterations.                           0.01
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      1.4327451661        0.00
+        2        PCG       F         0.10E+01      0.0000003529        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      1.8215259066        0.00
+        2        PCG       F         0.10E+01      0.0000003049        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      2.0315966393        0.00
+        2        PCG       F         0.10E+01      0.0000004432        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      1.8001935164        0.00
+        2        PCG       F         0.10E+01      0.0000005103        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_zz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      2.0374561318        0.00
+        2        PCG       F         0.10E+01      0.0000002810        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      4.8800630414        0.00
+        2        PCG       F         0.10E+01      0.0000013537        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      4.9605480512        0.00
+        2        PCG       F         0.10E+01      0.0000008174        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      3.9009871367        0.00
+        2        PCG       F         0.10E+01      0.0000009854        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator fc
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     76.9601911953        0.00
+        2        PCG       F         0.10E+01      0.0831911506        0.08
+        3        PCG       F         0.11E+01      0.0002102718        0.13
+        4        PCG       F         0.11E+01      0.0000004315        0.18
+        5        PCG       F         0.11E+01      0.0000000013        0.23
+        6        PCG       F         0.11E+01      0.0000000000        0.28
+  The linear solver converged in    6 iterations.                           0.28
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     49.0430479020        0.00
+        2        PCG       F         0.94E+00      1.2563885146        0.05
+        3        PCG       F         0.47E+00      0.1491269442        0.10
+        4        PCG       F         0.59E+00      0.0027363471        0.15
+        5        PCG       F         0.72E+00      0.0000500960        0.19
+        6        PCG       F         0.80E+00      0.0000005365        0.24
+        7        PCG       F         0.73E+00      0.0000000014        0.28
+        8        PCG       F         0.97E+00      0.0000000000        0.33
+  The linear solver converged in    8 iterations.                           0.33
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     43.3578591770        0.00
+        2        PCG       F         0.83E+00      6.5940080940        0.05
+        3        PCG       F         0.41E+00      0.1087118055        0.10
+        4        PCG       F         0.75E+00      0.0024419881        0.14
+        5        PCG       F         0.78E+00      0.0000334950        0.18
+        6        PCG       F         0.73E+00      0.0000006519        0.22
+        7        PCG       F         0.78E+00      0.0000000029        0.26
+        8        PCG       F         0.87E+00      0.0000000000        0.30
+  The linear solver converged in    8 iterations.                           0.30
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     25.2670464490        0.00
+        2        PCG       F         0.91E+00      1.5380871959        0.04
+        3        PCG       F         0.40E+00      0.0537259262        0.09
+        4        PCG       F         0.76E+00      0.0011666076        0.13
+        5        PCG       F         0.79E+00      0.0000022900        0.17
+        6        PCG       F         0.86E+00      0.0000000141        0.21
+        7        PCG       F         0.73E+00      0.0000000005        0.25
+        8        PCG       F         0.80E+00      0.0000000000        0.29
+  The linear solver converged in    8 iterations.                           0.29
+         Write the resulting psi1 in restart file... not implemented yet
+ ISSC| response: CheckSum = 0.2484822296618402E+03
+  jatom           2 tr(P*fc)=  0.83998340166607877     
+  jatom           2           1 tr(P*efg)=  0.47821202411018998     
+  jatom           2           2 tr(P*efg)=  0.80793545786737120     
+  jatom           2           3 tr(P*efg)=   4.6800625920926833E-002
+  jatom           2           4 tr(P*efg)=   7.0055147535384887E-002
+  jatom           2           5 tr(P*efg)=   3.5870966880177386E-002
+  jatom           2           6 tr(P*efg)= -0.54826717164557492     
+  jatom           3 tr(P*fc)=  0.82134582580220084     
+  jatom           3           1 tr(P*efg)=  0.46785517912428209     
+  jatom           3           2 tr(P*efg)= -0.78074093628341690     
+  jatom           3           3 tr(P*efg)=  -5.2500147547422896E-002
+  jatom           3           4 tr(P*efg)=   6.2761107764372298E-002
+  jatom           3           5 tr(P*efg)=   4.0142750519878659E-002
+  jatom           3           6 tr(P*efg)= -0.53061628688865448     
+ ISSC| fermi_contact: CheckSum = 0.2095424254074255E+02
+ ISSC| pso_x: CheckSum = 0.9009247795765092E+00
+ ISSC| pso_y: CheckSum = 0.1120404554808317E+01
+ ISSC| pso_z: CheckSum = 0.1488515885696916E+01
+ ISSC| efg (3xx-rr)/3: CheckSum = 0.1175407590315484E+01
+ ISSC| efg (3yy-rr)/3: CheckSum = 0.1027542456072438E+01
+ ISSC| efg (3zz-rr)/3: CheckSum = 0.5664490771311536E+00
+ ISSC| efg xy: CheckSum = 0.8759533813163334E+00
+ ISSC| efg xz: CheckSum = 0.4009564847457542E+00
+ ISSC| efg yz: CheckSum = 0.5688694872089265E+00
+ ISSC| all operator: CheckSum = 0.2907926623761438E+02
+         *** Self consistent optimization of the response wavefunctions ***
+
+         Response to the perturbation operator efg_xx
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0125161236        0.00
+        2        PCG       F         0.10E+01      0.0000000034        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0144821946        0.00
+        2        PCG       F         0.10E+01      0.0000000031        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0051214122        0.00
+        2        PCG       F         0.10E+01      0.0000000009        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0084434170        0.00
+        2        PCG       F         0.10E+01      0.0000000008        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0034367912        0.00
+        2        PCG       F         0.10E+01      0.0000000004        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_zz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0075109454        0.00
+        2        PCG       F         0.10E+01      0.0000000019        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0079778077        0.00
+        2        PCG       F         0.10E+01      0.0000000016        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0123194099        0.00
+        2        PCG       F         0.10E+01      0.0000000042        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0143612907        0.00
+        2        PCG       F         0.10E+01      0.0000000025        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator fc
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.4009088524        0.00
+        2        PCG       F         0.11E+01      0.0014190408        0.04
+        3        PCG       F         0.11E+01      0.0000024387        0.08
+        4        PCG       F         0.11E+01      0.0000000090        0.12
+        5        PCG       F         0.11E+01      0.0000000000        0.16
+  The linear solver converged in    5 iterations.                           0.16
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     59.6170484146        0.00
+        2        PCG       F         0.91E+00      1.3285470554        0.06
+        3        PCG       F         0.61E+00      0.1491972383        0.10
+        4        PCG       F         0.46E+00      0.0069200773        0.16
+        5        PCG       F         0.71E+00      0.0000815054        0.20
+        6        PCG       F         0.87E+00      0.0000000391        0.24
+        7        PCG       F         0.86E+00      0.0000000014        0.27
+        8        PCG       F         0.80E+00      0.0000000000        0.31
+  The linear solver converged in    8 iterations.                           0.31
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     52.2428001272        0.00
+        2        PCG       F         0.74E+00     11.1136454411        0.04
+        3        PCG       F         0.45E+00      0.0540722844        0.07
+        4        PCG       F         0.87E+00      0.0005045401        0.11
+        5        PCG       F         0.79E+00      0.0000101091        0.14
+        6        PCG       F         0.82E+00      0.0000000391        0.18
+        7        PCG       F         0.71E+00      0.0000000015        0.21
+        8        PCG       F         0.84E+00      0.0000000000        0.24
+  The linear solver converged in    8 iterations.                           0.24
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     27.6580003755        0.00
+        2        PCG       F         0.93E+00      0.2134286508        0.04
+        3        PCG       F         0.71E+00      0.0237153702        0.07
+        4        PCG       F         0.45E+00      0.0014978148        0.10
+        5        PCG       F         0.73E+00      0.0000002920        0.14
+        6        PCG       F         0.88E+00      0.0000000039        0.18
+        7        PCG       F         0.70E+00      0.0000000001        0.21
+        8        PCG       F         0.81E+00      0.0000000000        0.25
+  The linear solver converged in    8 iterations.                           0.25
+         Write the resulting psi1 in restart file... not implemented yet
+ ISSC| response: CheckSum = 0.1780821926411767E+03
+  jatom           1 tr(P*fc)=   609.22243998792987     
+  jatom           1           1 tr(P*efg)= -0.64834611576707224     
+  jatom           1           2 tr(P*efg)=   1.6223956196915815E-002
+  jatom           1           3 tr(P*efg)=   6.3966259936196175E-003
+  jatom           1           4 tr(P*efg)= -0.14920370328271554     
+  jatom           1           5 tr(P*efg)=  -5.9199268494598285E-002
+  jatom           1           6 tr(P*efg)=  0.79754981904981381     
+  jatom           3 tr(P*fc)=  0.82134582580220072     
+  jatom           3           1 tr(P*efg)=  0.46785517912428354     
+  jatom           3           2 tr(P*efg)= -0.78074093628341668     
+  jatom           3           3 tr(P*efg)=  -5.2500147547422875E-002
+  jatom           3           4 tr(P*efg)=   6.2761107764370994E-002
+  jatom           3           5 tr(P*efg)=   4.0142750519878645E-002
+  jatom           3           6 tr(P*efg)= -0.53061628688865459     
+ ISSC| fermi_contact: CheckSum = 0.2075166791102887E+02
+ ISSC| pso_x: CheckSum = 0.8408743527934674E+00
+ ISSC| pso_y: CheckSum = 0.1057646194409344E+01
+ ISSC| pso_z: CheckSum = 0.1408686385961336E+01
+ ISSC| efg (3xx-rr)/3: CheckSum = 0.1105618880616276E+01
+ ISSC| efg (3yy-rr)/3: CheckSum = 0.9798854379761995E+00
+ ISSC| efg (3zz-rr)/3: CheckSum = 0.5265139325954380E+00
+ ISSC| efg xy: CheckSum = 0.8095887864384406E+00
+ ISSC| efg xz: CheckSum = 0.3677233295168786E+00
+ ISSC| efg yz: CheckSum = 0.5370463255705038E+00
+ ISSC| all operator: CheckSum = 0.2838525153690675E+02
+         *** Self consistent optimization of the response wavefunctions ***
+
+         Response to the perturbation operator efg_xx
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0117078605        0.00
+        2        PCG       F         0.10E+01      0.0000000038        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0136194143        0.00
+        2        PCG       F         0.10E+01      0.0000000034        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_xz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0047476408        0.00
+        2        PCG       F         0.10E+01      0.0000000008        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yy
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0077611481        0.00
+        2        PCG       F         0.10E+01      0.0000000011        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_yz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0031541991        0.00
+        2        PCG       F         0.10E+01      0.0000000004        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator efg_zz
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0070187782        0.00
+        2        PCG       F         0.10E+01      0.0000000019        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0074261382        0.00
+        2        PCG       F         0.10E+01      0.0000000016        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0116094573        0.00
+        2        PCG       F         0.10E+01      0.0000000038        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator pso_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.0136275390        0.00
+        2        PCG       F         0.10E+01      0.0000000043        0.00
+        3        PCG       F         0.10E+01      0.0000000000        0.00
+  The linear solver converged in    3 iterations.                           0.00
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator fc
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.3970170568        0.00
+        2        PCG       F         0.11E+01      0.0015044842        0.04
+        3        PCG       F         0.11E+01      0.0000024847        0.07
+        4        PCG       F         0.11E+01      0.0000000087        0.10
+        5        PCG       F         0.11E+01      0.0000000000        0.14
+  The linear solver converged in    5 iterations.                           0.14
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_x
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     59.6170484146        0.00
+        2        PCG       F         0.91E+00      1.3285470554        0.04
+        3        PCG       F         0.61E+00      0.1491972383        0.08
+        4        PCG       F         0.46E+00      0.0069200773        0.11
+        5        PCG       F         0.71E+00      0.0000815054        0.15
+        6        PCG       F         0.87E+00      0.0000000391        0.19
+        7        PCG       F         0.86E+00      0.0000000014        0.22
+        8        PCG       F         0.80E+00      0.0000000000        0.25
+  The linear solver converged in    8 iterations.                           0.25
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_y
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     52.2428001272        0.00
+        2        PCG       F         0.74E+00     11.1136454411        0.04
+        3        PCG       F         0.45E+00      0.0540722844        0.07
+        4        PCG       F         0.87E+00      0.0005045401        0.12
+        5        PCG       F         0.79E+00      0.0000101091        0.16
+        6        PCG       F         0.82E+00      0.0000000391        0.19
+        7        PCG       F         0.71E+00      0.0000000015        0.23
+        8        PCG       F         0.84E+00      0.0000000000        0.27
+  The linear solver converged in    8 iterations.                           0.27
+         Write the resulting psi1 in restart file... not implemented yet
+         Response to the perturbation operator r_z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00     27.6580003755        0.00
+        2        PCG       F         0.93E+00      0.2134286508        0.04
+        3        PCG       F         0.71E+00      0.0237153702        0.08
+        4        PCG       F         0.45E+00      0.0014978148        0.12
+        5        PCG       F         0.73E+00      0.0000002920        0.16
+        6        PCG       F         0.88E+00      0.0000000039        0.20
+        7        PCG       F         0.70E+00      0.0000000001        0.24
+        8        PCG       F         0.81E+00      0.0000000000        0.27
+  The linear solver converged in    8 iterations.                           0.27
+         Write the resulting psi1 in restart file... not implemented yet
+ ISSC| response: CheckSum = 0.1779363308056154E+03
+  jatom           1 tr(P*fc)=   609.22243998792987     
+  jatom           1           1 tr(P*efg)= -0.64834611576707224     
+  jatom           1           2 tr(P*efg)=   1.6223956196915832E-002
+  jatom           1           3 tr(P*efg)=   6.3966259936196184E-003
+  jatom           1           4 tr(P*efg)= -0.14920370328271554     
+  jatom           1           5 tr(P*efg)=  -5.9199268494598195E-002
+  jatom           1           6 tr(P*efg)=  0.79754981904981381     
+  jatom           2 tr(P*fc)=  0.83998340166607866     
+  jatom           2           1 tr(P*efg)=  0.47821202411018948     
+  jatom           2           2 tr(P*efg)=  0.80793545786737087     
+  jatom           2           3 tr(P*efg)=   4.6800625920926819E-002
+  jatom           2           4 tr(P*efg)=   7.0055147535383985E-002
+  jatom           2           5 tr(P*efg)=   3.5870966880177366E-002
+  jatom           2           6 tr(P*efg)= -0.54826717164557348     
+ ISSC| CheckSum K =  0.284413E+04
+
+ ===============================================================================
+                        ENDED LINRES CALCULATION
+ ===============================================================================
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops     4 x     5 x     4                 2880       0.0%    100.0%      0.0%     
+ flops     5 x     5 x     4                 7000       0.0%    100.0%      0.0%     
+ flops     4 x     5 x     5                 8200       0.0%    100.0%      0.0%     
+ flops    14 x     5 x     4                10080       0.0%    100.0%      0.0%     
+ flops     4 x     5 x    14                10080       0.0%    100.0%      0.0%     
+ flops     5 x     5 x     5                20000       0.0%    100.0%      0.0%     
+ flops     2 x     2 x     5                22320       0.0%    100.0%      0.0%     
+ flops     5 x     5 x    14                24500       0.0%    100.0%      0.0%     
+ flops    14 x     5 x     5                28700       0.0%    100.0%      0.0%     
+ flops    14 x     2 x     5                52080       0.0%    100.0%      0.0%     
+ flops     2 x    14 x     5                52080       0.0%    100.0%      0.0%     
+ flops     2 x     5 x     2               103360       0.0%    100.0%      0.0%     
+ flops    14 x     5 x     2               361760       0.0%    100.0%      0.0%     
+ flops     2 x     5 x    14               361760       0.0%    100.0%      0.0%     
+ flops    14 x    14 x     5               364560       0.0%    100.0%      0.0%     
+ flops    14 x     5 x    14              1301440       0.0%    100.0%      0.0%     
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                         2.730800E+06       0.0%    100.0%      0.0%
+ flops max/rank                      2.170120E+06       0.0%    100.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                               7234       0.0%    100.0%      0.0%
+ number of processed stacks                  4882       0.0%    100.0%      0.0%
+ average stack size                                     0.0       1.5       0.0
+ marketing flops                     2.845100E+06
+ -------------------------------------------------------------------------------
+ # multiplications                           1009
+ max memory usage/rank               1.476461E+09
+ # max total images/rank                        2
+ # max 3D layers                                1
+ # MPI messages exchanged                    2018
+ MPI messages size (bytes):
+  total size                       661.600000E+03
+  min size                           0.000000E+00
+  max size                         720.000000E+00
+  average size                     327.849365E+00
+ MPI breakdown and total messages size (bytes):
+             size <=      128                 937                    50000
+       128 < size <=     8192                1081                   611600
+      8192 < size <=    32768                   0                        0
+     32768 < size <=   131072                   0                        0
+    131072 < size <=  4194304                   0                        0
+   4194304 < size <= 16777216                   0                        0
+  16777216 < size                               0                        0
+ -------------------------------------------------------------------------------
+
+ *** WARNING in dbcsr_mm.F:301 :: Using a non-square number of MPI ranks ***
+ *** might lead to poor performance. Used ranks: 2 Suggested: 1 4        ***
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast               17                     12.
+ MP_Allreduce         3802                      8.
+ MP_Alltoall         14044                    236.
+ MP_ISend             7356                    141.
+ MP_IRecv             7800                     68.
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GRID STATISTICS                              -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ LP    KERNEL             BACKEND                              COUNT     PERCENT
+ 0     collocate ortho    CPU                                  18468      32.39%
+ 1     collocate ortho    CPU                                  10044      17.62%
+ 0     integrate ortho    CPU                                   9690      17.00%
+ 2     collocate ortho    CPU                                   5346       9.38%
+ 1     integrate ortho    CPU                                   5270       9.24%
+ 3     collocate ortho    CPU                                   2916       5.11%
+ 2     integrate ortho    CPU                                   2805       4.92%
+ 3     integrate ortho    CPU                                   1530       2.68%
+ 0     collocate general  CPU                                    322       0.56%
+ 4     collocate ortho    CPU                                    162       0.28%
+ 2     collocate general  CPU                                    161       0.28%
+ 0     integrate general  CPU                                    144       0.25%
+ 4     integrate ortho    CPU                                     85       0.15%
+ 2     integrate general  CPU                                     72       0.13%
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ library                           4132     0.000     0.000     0.974     0.983
+ 2d_local                          2058     0.002     0.002     0.634     0.641
+ 1d_local                          2058     0.002     0.002     0.336     0.337
+ 2d_l_fw_o_60_60_30                 740     0.309     0.311     0.309     0.311
+ 2d_l_bw_o_60_60_30                 577     0.285     0.289     0.285     0.289
+ 1d_l_fw_o_60_1800                  740     0.208     0.209     0.208     0.209
+ 1d_l_bw_o_60_1800                  577     0.111     0.111     0.111     0.111
+ 2d_l_fw_o_36_36_18                 162     0.023     0.023     0.023     0.023
+ 2d_l_bw_o_36_36_18                  85     0.013     0.013     0.013     0.013
+ 1d_l_fw_o_36_649                   162     0.004     0.009     0.004     0.009
+ 1d_l_bw_o_36_649                    85     0.002     0.005     0.002     0.005
+ register_2d_local                    8     0.000     0.000     0.004     0.004
+ register_2d_l_fw_o_36_36_18          1     0.001     0.002     0.001     0.002
+ register_2d_l_bw_o_36_36_18          1     0.001     0.001     0.001     0.001
+ 2d_l_fw_o_20_20_10                 162     0.001     0.001     0.001     0.001
+ 2d_l_bw_o_20_20_10                  85     0.001     0.001     0.001     0.001
+ register_2d_l_fw_o_60_60_30          1     0.001     0.001     0.001     0.001
+ 1d_l_fw_o_20_201                   162     0.000     0.001     0.000     0.001
+ register_2d_l_bw_o_60_60_30          1     0.000     0.001     0.000     0.001
+ register_1d_local                    8     0.000     0.000     0.000     0.000
+ 2d_l_fw_o_12_12_6                  162     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_20_201                    85     0.000     0.000     0.000     0.000
+ 2d_l_bw_o_12_12_6                   85     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_12_73                    162     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_20_20_10          1     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_12_12_6           1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_36_649            1     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_12_73                     85     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_36_649            1     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_20_20_10          1     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_12_12_6           1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_60_1800           1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_60_1800           1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_20_201            1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_12_73             1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_20_201            1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_12_73             1     0.000     0.000     0.000     0.000
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                  7           4           4
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 666
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group              175
+ MP_Bcast              277                 103727.
+ MP_Allreduce         3856                    560.
+ MP_Sync                12
+ MP_Alltoall          2319                2059353.
+ MP_SendRecv           865                 365546.
+ MP_ISendRecv          412                 375773.
+ MP_Wait               412
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ J. VandeVondele, J. Hutter.
+ J. Chem. Phys. 118, 4365-4369 (2003).
+ An efficient orbital transformation method for electronic structure 
+ calculations.
+ https://doi.org/10.1063/1.1543154
+
+ M. Krack, M. Parrinello.
+ Phys. Chem. Chem. Phys. 2, 2105-2112 (2000).
+ All-electron ab-initio molecular dynamics.
+ https://doi.org/10.1039/b001167n
+
+ G. Lippert, J. Hutter, M. Parrinello.
+ Theor. Chem. Acc. 103, 124-140 (1999).
+ The Gaussian and augmented-plane-wave density functional method for ab initio 
+ molecular dynamics simulations.
+ https://doi.org/10.1007/s002140050523
+
+ A. D. Becke.
+ Phys. Rev. A 38, 3098-3100 (1988).
+ Density-functional exchange-energy approximation with correct asymptotic 
+ behavior.
+ https://doi.org/10.1103/PhysRevA.38.3098
+
+ C. T. Lee, W. T. Yang, R. G. Parr.
+ Phys. Rev. B 37, 785-789 (1988).
+ Development of the Colle-Salvetti correlation-energy formula into a functional 
+ of the electron density.
+ https://doi.org/10.1103/PhysRevB.37.785
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.003    0.003    3.723    3.723
+ linres_calculation                   1  2.0    0.000    0.000    3.274    3.274
+ linres_calculation_low               1  3.0    0.001    0.001    3.274    3.274
+ issc_response                        3  4.0    0.000    0.000    3.189    3.189
+ linres_solver                       39  5.0    0.011    0.021    3.189    3.189
+ apply_op                           177  6.0    0.002    0.002    3.125    3.135
+ fft_wrap_pw1pw2                   2058 10.4    0.007    0.007    1.872    1.925
+ apply_op_2_dft                      76  7.0    0.003    0.003    1.906    1.907
+ fft_wrap_pw1pw2_130               1317 11.4    0.043    0.046    1.733    1.786
+ fft3d_ps                          2058 12.4    1.174    1.176    1.607    1.664
+ qs_fxc_apply                        76  8.0    0.001    0.001    1.201    1.254
+ qs_fxc_eval                         76  9.0    0.109    0.109    1.076    1.076
+ qs_rho_update_rho_low              162  7.3    0.001    0.002    0.848    0.848
+ calculate_rho_elec                 162  8.3    0.036    0.036    0.834    0.834
+ density_rs2pw                      162  9.3    0.003    0.003    0.663    0.677
+ xc_calc_2nd_deriv_analytical       380 10.8    0.132    0.133    0.608    0.611
+ xc_pw_divergence                    85 10.9    0.044    0.044    0.502    0.505
+ prepare_gapw_den                   161  7.5    0.002    0.002    0.445    0.446
+ integrate_v_rspace                  85  8.1    0.001    0.001    0.356    0.412
+ qs_energies                          1  2.0    0.000    0.000    0.399    0.399
+ p_env_update_rho                    76  7.0    0.000    0.000    0.390    0.390
+ scf_env_do_scf                       1  3.0    0.000    0.000    0.371    0.371
+ put_rho0_on_grid                   161  8.5    0.039    0.040    0.348    0.349
+ potential_pw2rs                     85  9.1    0.002    0.002    0.291    0.343
+ mp_alltoall_z22v                  2058 14.4    0.283    0.335    0.283    0.335
+ scf_env_do_scf_inner_loop            8  4.0    0.000    0.001    0.329    0.329
+ yz_to_x                           1226 13.5    0.076    0.076    0.265    0.321
+ qs_ks_update_qs_env                 10  5.0    0.000    0.000    0.297    0.297
+ rebuild_ks_matrix                    9  6.0    0.000    0.000    0.296    0.296
+ qs_ks_build_kohn_sham_matrix         9  7.0    0.001    0.001    0.296    0.296
+ cp_dbcsr_sm_fm_multiply            625  7.1    0.004    0.004    0.240    0.250
+ dbcsr_multiply_generic            1009  9.1    0.015    0.015    0.219    0.219
+ transfer_rs2pw                     809 10.2    0.002    0.002    0.176    0.193
+ fxc_atom_calc                       76  9.0    0.053    0.085    0.124    0.177
+ transfer_rs2pw_130                 323 10.9    0.097    0.097    0.151    0.168
+ qs_vxc_create                        9  8.0    0.000    0.000    0.164    0.164
+ xc_vxc_pw_create                     9  9.0    0.003    0.003    0.164    0.164
+ x_to_yz                            832 13.2    0.062    0.063    0.155    0.157
+ grid_collocate_task_list           162  9.3    0.128    0.144    0.128    0.144
+ apply_op_1                         177  7.0    0.000    0.000    0.134    0.143
+ cp_dbcsr_sm_fm_multiply_core       625  8.1    0.001    0.001    0.123    0.124
+ xc_rho_set_and_dset_create          10 10.1    0.021    0.022    0.120    0.121
+ fft_wrap_pw1pw2_50                 247 11.3    0.004    0.004    0.107    0.108
+ make_m2s                          2018 10.1    0.007    0.007    0.102    0.103
+ dbcsr_complete_redistribute       1702  9.2    0.022    0.023    0.090    0.100
+ xc_functional_eval                 700 10.9    0.001    0.001    0.087    0.097
+ transfer_pw2rs                     412  9.9    0.001    0.001    0.089    0.090
+ calculate_rho_atom                 322  8.5    0.067    0.088    0.067    0.088
+ pw_gather_p                       1226 12.5    0.082    0.083    0.082    0.083
+ make_images                       2018 11.1    0.017    0.017    0.077    0.079
+ mp_sendrecv_dv                     809 12.2    0.062    0.079    0.062    0.079
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 1
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 16:46:31.243
+ ***** ** ***  *** **   PROGRAM RAN ON                                    login3
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2439069
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...
