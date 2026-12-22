@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 18:10:35.216
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 22:04:32.125
  ***** ** ***  *** **   PROGRAM STARTED ON                                login3
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                               1428374
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1087578
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -29,7 +29,7 @@
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 17:51:24
+ CP2K| Program compiled at                                   2026-12-22 22:00:08
  CP2K| Program compiled on                                                login3
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
@@ -67,12 +67,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal            526935252     526935252     526935252     526935252
- MEMORY| MemFree             262652888     262652888     262653128     262653008
+ MEMORY| MemFree             211290704     211290704     211291208     211290956
  MEMORY| Buffers                   176           176           176           176
- MEMORY| Cached              127429584     127429584     127429584     127429584
- MEMORY| Slab                 33519860      33519812      33519860      33519836
- MEMORY| SReclaimable         28873636      28873636      28873636      28873636
- MEMORY| MemLikelyFree       408718288     408718288     408718528     408718408
+ MEMORY| Cached              148014924     148014924     148014924     148014924
+ MEMORY| Slab                 38984396      38984396      38984396      38984396
+ MEMORY| SReclaimable         33864080      33864080      33864080      33864080
+ MEMORY| MemLikelyFree       382704536     382704536     382705040     382704788
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -277,7 +277,7 @@
         5        PCG       F         0.70E+00      0.0000486410        0.01
         6        PCG       F         0.60E+00      0.0000060019        0.01
         7        PCG       F         0.97E+00      0.0000005884        0.01
-        8        PCG       F         0.53E+00      0.0000000864        0.01
+        8        PCG       F         0.53E+00      0.0000000864        0.02
         9        PCG       F         0.78E+00      0.0000000129        0.02
        10        PCG       F         0.89E+00      0.0000000026        0.02
        11        PCG       F         0.61E+00      0.0000000003        0.02
@@ -290,7 +290,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.1552475196        0.00
         2        PCG       F         0.10E+01      0.0185516613        0.00
-        3        PCG       F         0.48E+00      0.0023958806        0.00
+        3        PCG       F         0.48E+00      0.0023958806        0.01
         4        PCG       F         0.99E+00      0.0005062060        0.01
         5        PCG       F         0.69E+00      0.0000852436        0.01
         6        PCG       F         0.66E+00      0.0000138148        0.01
@@ -298,7 +298,7 @@
         8        PCG       F         0.55E+00      0.0000001833        0.01
         9        PCG       F         0.95E+00      0.0000000307        0.01
        10        PCG       F         0.80E+00      0.0000000049        0.01
-       11        PCG       F         0.60E+00      0.0000000003        0.01
+       11        PCG       F         0.60E+00      0.0000000003        0.02
        12        PCG       F         0.10E+01      0.0000000000        0.02
   The linear solver converged in   12 iterations.                           0.02
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_p.lr>
@@ -308,7 +308,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.1458873319        0.00
         2        PCG       F         0.10E+01      0.0074439998        0.00
-        3        PCG       F         0.62E+00      0.0012154541        0.00
+        3        PCG       F         0.62E+00      0.0012154541        0.01
         4        PCG       F         0.80E+00      0.0002500395        0.01
         5        PCG       F         0.70E+00      0.0000416983        0.01
         6        PCG       F         0.62E+00      0.0000061405        0.01
@@ -316,7 +316,7 @@
         8        PCG       F         0.52E+00      0.0000001005        0.01
         9        PCG       F         0.82E+00      0.0000000151        0.01
        10        PCG       F         0.91E+00      0.0000000023        0.01
-       11        PCG       F         0.62E+00      0.0000000003        0.01
+       11        PCG       F         0.62E+00      0.0000000003        0.02
        12        PCG       F         0.88E+00      0.0000000000        0.02
   The linear solver converged in   12 iterations.                           0.02
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_p.lr>
@@ -326,7 +326,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0379245946        0.00
         2        PCG       F         0.10E+01      0.0017691786        0.00
-        3        PCG       F         0.66E+00      0.0003013370        0.00
+        3        PCG       F         0.66E+00      0.0003013370        0.01
         4        PCG       F         0.73E+00      0.0000517971        0.01
         5        PCG       F         0.83E+00      0.0000100848        0.01
         6        PCG       F         0.56E+00      0.0000014578        0.01
@@ -334,8 +334,8 @@
         8        PCG       F         0.64E+00      0.0000000280        0.01
         9        PCG       F         0.61E+00      0.0000000034        0.01
        10        PCG       F         0.94E+00      0.0000000010        0.01
-       11        PCG       F         0.62E+00      0.0000000001        0.01
-  The linear solver converged in   11 iterations.                           0.01
+       11        PCG       F         0.62E+00      0.0000000001        0.02
+  The linear solver converged in   11 iterations.                           0.02
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_rxp.lr>
          Response to the perturbation operator L_y
 
@@ -343,7 +343,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0280402210        0.00
         2        PCG       F         0.11E+01      0.0004271633        0.00
-        3        PCG       F         0.67E+00      0.0000653363        0.00
+        3        PCG       F         0.67E+00      0.0000653363        0.01
         4        PCG       F         0.68E+00      0.0000036312        0.01
         5        PCG       F         0.81E+00      0.0000001522        0.01
         6        PCG       F         0.74E+00      0.0000000483        0.01
@@ -359,7 +359,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0361336199        0.00
         2        PCG       F         0.10E+01      0.0017782819        0.00
-        3        PCG       F         0.61E+00      0.0003474035        0.00
+        3        PCG       F         0.61E+00      0.0003474035        0.01
         4        PCG       F         0.71E+00      0.0000599881        0.01
         5        PCG       F         0.75E+00      0.0000131969        0.01
         6        PCG       F         0.63E+00      0.0000013012        0.01
@@ -367,8 +367,8 @@
         8        PCG       F         0.55E+00      0.0000000285        0.01
         9        PCG       F         0.69E+00      0.0000000024        0.01
        10        PCG       F         0.11E+01      0.0000000004        0.01
-       11        PCG       F         0.68E+00      0.0000000001        0.01
-  The linear solver converged in   11 iterations.                           0.01
+       11        PCG       F         0.68E+00      0.0000000001        0.02
+  The linear solver converged in   11 iterations.                           0.02
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_rxp.lr>
          Response to the perturbation operator (dk-dl)xp for -state-    1 in dir. x
 
@@ -377,17 +377,17 @@
         1        PCG       F         0.00E+00      2.0734585410        0.00
         2        PCG       F         0.94E+00      0.1051394544        0.00
         3        PCG       F         0.65E+00      0.0131948794        0.00
-        4        PCG       F         0.54E+00      0.0009454458        0.00
+        4        PCG       F         0.54E+00      0.0009454458        0.01
         5        PCG       F         0.70E+00      0.0002267974        0.01
         6        PCG       F         0.63E+00      0.0000166966        0.01
         7        PCG       F         0.86E+00      0.0000025857        0.01
         8        PCG       F         0.10E+01      0.0000004065        0.01
         9        PCG       F         0.53E+00      0.0000000272        0.01
        10        PCG       F         0.11E+01      0.0000000026        0.01
-       11        PCG       F         0.80E+00      0.0000000003        0.01
-       12        PCG       F         0.86E+00      0.0000000001        0.01
-       13        PCG       F         0.58E+00      0.0000000000        0.01
-  The linear solver converged in   13 iterations.                           0.01
+       11        PCG       F         0.80E+00      0.0000000003        0.02
+       12        PCG       F         0.86E+00      0.0000000001        0.02
+       13        PCG       F         0.58E+00      0.0000000000        0.02
+  The linear solver converged in   13 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-1.lr>
@@ -405,7 +405,7 @@
         8        PCG       F         0.11E+01      0.0000004916        0.01
         9        PCG       F         0.51E+00      0.0000000243        0.01
        10        PCG       F         0.95E+00      0.0000000045        0.01
-       11        PCG       F         0.57E+00      0.0000000005        0.01
+       11        PCG       F         0.57E+00      0.0000000005        0.02
        12        PCG       F         0.61E+00      0.0000000000        0.02
   The linear solver converged in   12 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
@@ -426,7 +426,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      5.1064300744        0.00
         2        PCG       F         0.10E+01      0.1323561703        0.00
-        3        PCG       F         0.73E+00      0.0130096645        0.00
+        3        PCG       F         0.73E+00      0.0130096645        0.01
         4        PCG       F         0.58E+00      0.0014417634        0.01
         5        PCG       F         0.89E+00      0.0001581803        0.01
         6        PCG       F         0.56E+00      0.0000308063        0.01
@@ -434,10 +434,10 @@
         8        PCG       F         0.73E+00      0.0000004189        0.01
         9        PCG       F         0.53E+00      0.0000000669        0.01
        10        PCG       F         0.92E+00      0.0000000136        0.01
-       11        PCG       F         0.53E+00      0.0000000015        0.01
-       12        PCG       F         0.96E+00      0.0000000002        0.01
-       13        PCG       F         0.80E+00      0.0000000000        0.01
-  The linear solver converged in   13 iterations.                           0.01
+       11        PCG       F         0.53E+00      0.0000000015        0.02
+       12        PCG       F         0.96E+00      0.0000000002        0.02
+       13        PCG       F         0.80E+00      0.0000000000        0.02
+  The linear solver converged in   13 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-1.lr>
@@ -456,8 +456,8 @@
         9        PCG       F         0.95E+00      0.0000000750        0.01
        10        PCG       F         0.80E+00      0.0000000121        0.01
        11        PCG       F         0.60E+00      0.0000000009        0.01
-       12        PCG       F         0.10E+01      0.0000000001        0.01
-  The linear solver converged in   12 iterations.                           0.01
+       12        PCG       F         0.10E+01      0.0000000001        0.02
+  The linear solver converged in   12 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-1.lr>
@@ -476,7 +476,7 @@
         9        PCG       F         0.62E+00      0.0000002873        0.01
        10        PCG       F         0.82E+00      0.0000000879        0.01
        11        PCG       F         0.72E+00      0.0000000081        0.01
-       12        PCG       F         0.91E+00      0.0000000010        0.02
+       12        PCG       F         0.91E+00      0.0000000010        0.01
        13        PCG       F         0.92E+00      0.0000000002        0.02
        14        PCG       F         0.58E+00      0.0000000000        0.02
   The linear solver converged in   14 iterations.                           0.02
@@ -489,7 +489,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.7828144410        0.00
         2        PCG       F         0.10E+01      0.0874089777        0.00
-        3        PCG       F         0.63E+00      0.0072839831        0.01
+        3        PCG       F         0.63E+00      0.0072839831        0.00
         4        PCG       F         0.57E+00      0.0004599255        0.01
         5        PCG       F         0.69E+00      0.0001411563        0.01
         6        PCG       F         0.65E+00      0.0000076160        0.01
@@ -498,8 +498,8 @@
         9        PCG       F         0.81E+00      0.0000000421        0.01
        10        PCG       F         0.75E+00      0.0000000060        0.01
        11        PCG       F         0.61E+00      0.0000000003        0.01
-       12        PCG       F         0.11E+01      0.0000000001        0.02
-  The linear solver converged in   12 iterations.                           0.02
+       12        PCG       F         0.11E+01      0.0000000001        0.01
+  The linear solver converged in   12 iterations.                           0.01
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-1.lr>
@@ -518,8 +518,8 @@
         9        PCG       F         0.89E+00      0.0000000584        0.01
        10        PCG       F         0.69E+00      0.0000000080        0.01
        11        PCG       F         0.70E+00      0.0000000009        0.01
-       12        PCG       F         0.11E+01      0.0000000001        0.02
-  The linear solver converged in   12 iterations.                           0.02
+       12        PCG       F         0.11E+01      0.0000000001        0.01
+  The linear solver converged in   12 iterations.                           0.01
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-1.lr>
@@ -538,7 +538,7 @@
         9        PCG       F         0.79E+00      0.0000009502        0.01
        10        PCG       F         0.84E+00      0.0000001735        0.01
        11        PCG       F         0.65E+00      0.0000000172        0.01
-       12        PCG       F         0.95E+00      0.0000000013        0.02
+       12        PCG       F         0.95E+00      0.0000000013        0.01
        13        PCG       F         0.90E+00      0.0000000001        0.02
   The linear solver converged in   13 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
@@ -569,8 +569,8 @@
        10        PCG       F         0.77E+00      0.0000000318        0.01
        11        PCG       F         0.63E+00      0.0000000051        0.01
        12        PCG       F         0.81E+00      0.0000000003        0.01
-       13        PCG       F         0.91E+00      0.0000000000        0.01
-  The linear solver converged in   13 iterations.                           0.01
+       13        PCG       F         0.91E+00      0.0000000000        0.02
+  The linear solver converged in   13 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -580,17 +580,17 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0897988558        0.00
         2        PCG       F         0.10E+01      0.0045826630        0.00
-        3        PCG       F         0.62E+00      0.0007481604        0.00
-        4        PCG       F         0.80E+00      0.0001538537        0.00
-        5        PCG       F         0.70E+00      0.0000256425        0.00
+        3        PCG       F         0.62E+00      0.0007481604        0.01
+        4        PCG       F         0.80E+00      0.0001538537        0.01
+        5        PCG       F         0.70E+00      0.0000256425        0.01
         6        PCG       F         0.62E+00      0.0000037789        0.01
         7        PCG       F         0.94E+00      0.0000003622        0.01
         8        PCG       F         0.52E+00      0.0000000620        0.01
         9        PCG       F         0.82E+00      0.0000000093        0.01
        10        PCG       F         0.91E+00      0.0000000014        0.01
-       11        PCG       F         0.62E+00      0.0000000002        0.01
-       12        PCG       F         0.88E+00      0.0000000000        0.01
-  The linear solver converged in   12 iterations.                           0.01
+       11        PCG       F         0.62E+00      0.0000000002        0.02
+       12        PCG       F         0.88E+00      0.0000000000        0.02
+  The linear solver converged in   12 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -600,8 +600,8 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0000834893        0.00
         2        PCG       F         0.10E+01      0.0000048012        0.00
-        3        PCG       F         0.59E+00      0.0000007678        0.00
-        4        PCG       F         0.77E+00      0.0000001578        0.00
+        3        PCG       F         0.59E+00      0.0000007678        0.01
+        4        PCG       F         0.77E+00      0.0000001578        0.01
         5        PCG       F         0.70E+00      0.0000000277        0.01
         6        PCG       F         0.60E+00      0.0000000034        0.01
         7        PCG       F         0.97E+00      0.0000000003        0.01
@@ -616,16 +616,16 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0354736267        0.00
         2        PCG       F         0.10E+01      0.0020410403        0.00
-        3        PCG       F         0.59E+00      0.0003264055        0.00
-        4        PCG       F         0.77E+00      0.0000670994        0.00
-        5        PCG       F         0.70E+00      0.0000117715        0.00
+        3        PCG       F         0.59E+00      0.0003264055        0.01
+        4        PCG       F         0.77E+00      0.0000670994        0.01
+        5        PCG       F         0.70E+00      0.0000117715        0.01
         6        PCG       F         0.60E+00      0.0000014527        0.01
         7        PCG       F         0.97E+00      0.0000001425        0.01
         8        PCG       F         0.53E+00      0.0000000209        0.01
         9        PCG       F         0.78E+00      0.0000000031        0.01
-       10        PCG       F         0.89E+00      0.0000000006        0.01
-       11        PCG       F         0.61E+00      0.0000000001        0.01
-  The linear solver converged in   11 iterations.                           0.01
+       10        PCG       F         0.89E+00      0.0000000006        0.02
+       11        PCG       F         0.61E+00      0.0000000001        0.02
+  The linear solver converged in   11 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -635,17 +635,17 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.1283598065        0.00
         2        PCG       F         0.10E+01      0.0069351334        0.00
-        3        PCG       F         0.61E+00      0.0011088943        0.00
-        4        PCG       F         0.79E+00      0.0002205261        0.00
+        3        PCG       F         0.61E+00      0.0011088943        0.01
+        4        PCG       F         0.79E+00      0.0002205261        0.01
         5        PCG       F         0.72E+00      0.0000351714        0.01
         6        PCG       F         0.63E+00      0.0000053890        0.01
         7        PCG       F         0.97E+00      0.0000004409        0.01
         8        PCG       F         0.61E+00      0.0000001054        0.01
         9        PCG       F         0.73E+00      0.0000000182        0.01
        10        PCG       F         0.80E+00      0.0000000031        0.01
-       11        PCG       F         0.60E+00      0.0000000003        0.01
-       12        PCG       F         0.91E+00      0.0000000000        0.01
-  The linear solver converged in   12 iterations.                           0.01
+       11        PCG       F         0.60E+00      0.0000000003        0.02
+       12        PCG       F         0.91E+00      0.0000000000        0.02
+  The linear solver converged in   12 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -655,7 +655,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0937689130        0.00
         2        PCG       F         0.10E+01      0.0052649700        0.00
-        3        PCG       F         0.59E+00      0.0008577574        0.00
+        3        PCG       F         0.59E+00      0.0008577574        0.01
         4        PCG       F         0.77E+00      0.0001809869        0.01
         5        PCG       F         0.69E+00      0.0000319366        0.01
         6        PCG       F         0.60E+00      0.0000037654        0.01
@@ -663,9 +663,9 @@
         8        PCG       F         0.57E+00      0.0000000380        0.01
         9        PCG       F         0.71E+00      0.0000000051        0.01
        10        PCG       F         0.81E+00      0.0000000011        0.01
-       11        PCG       F         0.62E+00      0.0000000001        0.01
-       12        PCG       F         0.93E+00      0.0000000000        0.01
-  The linear solver converged in   12 iterations.                           0.01
+       11        PCG       F         0.62E+00      0.0000000001        0.02
+       12        PCG       F         0.93E+00      0.0000000000        0.02
+  The linear solver converged in   12 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -676,15 +676,15 @@
         1        PCG       F         0.00E+00      0.0398957092        0.00
         2        PCG       F         0.10E+01      0.0020351985        0.00
         3        PCG       F         0.62E+00      0.0003323790        0.00
-        4        PCG       F         0.80E+00      0.0000684131        0.00
+        4        PCG       F         0.80E+00      0.0000684131        0.01
         5        PCG       F         0.70E+00      0.0000114187        0.01
         6        PCG       F         0.62E+00      0.0000016797        0.01
         7        PCG       F         0.93E+00      0.0000001622        0.01
         8        PCG       F         0.52E+00      0.0000000274        0.01
         9        PCG       F         0.82E+00      0.0000000041        0.01
        10        PCG       F         0.91E+00      0.0000000006        0.01
-       11        PCG       F         0.62E+00      0.0000000001        0.01
-  The linear solver converged in   11 iterations.                           0.01
+       11        PCG       F         0.62E+00      0.0000000001        0.02
+  The linear solver converged in   11 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-2.lr>
@@ -695,7 +695,7 @@
         1        PCG       F         0.00E+00      0.0080435185        0.00
         2        PCG       F         0.10E+01      0.0004627569        0.00
         3        PCG       F         0.59E+00      0.0000740153        0.00
-        4        PCG       F         0.77E+00      0.0000152160        0.00
+        4        PCG       F         0.77E+00      0.0000152160        0.01
         5        PCG       F         0.70E+00      0.0000026694        0.01
         6        PCG       F         0.60E+00      0.0000003294        0.01
         7        PCG       F         0.97E+00      0.0000000323        0.01
@@ -714,7 +714,7 @@
         1        PCG       F         0.00E+00      0.0477920297        0.00
         2        PCG       F         0.10E+01      0.0024500773        0.00
         3        PCG       F         0.62E+00      0.0004068968        0.00
-        4        PCG       F         0.78E+00      0.0000877610        0.00
+        4        PCG       F         0.78E+00      0.0000877610        0.01
         5        PCG       F         0.68E+00      0.0000153714        0.01
         6        PCG       F         0.61E+00      0.0000019935        0.01
         7        PCG       F         0.94E+00      0.0000001741        0.01
@@ -733,8 +733,8 @@
         1        PCG       F         0.00E+00      0.1302888666        0.00
         2        PCG       F         0.10E+01      0.0073738852        0.00
         3        PCG       F         0.59E+00      0.0011678766        0.00
-        4        PCG       F         0.78E+00      0.0002332532        0.00
-        5        PCG       F         0.71E+00      0.0000390057        0.00
+        4        PCG       F         0.78E+00      0.0002332532        0.01
+        5        PCG       F         0.71E+00      0.0000390057        0.01
         6        PCG       F         0.61E+00      0.0000056000        0.01
         7        PCG       F         0.95E+00      0.0000007324        0.01
         8        PCG       F         0.52E+00      0.0000001101        0.01
@@ -753,7 +753,7 @@
         1        PCG       F         0.00E+00      2.6027185433        0.00
         2        PCG       F         0.93E+00      0.4947689532        0.00
         3        PCG       F         0.60E+00      0.0506392930        0.00
-        4        PCG       F         0.83E+00      0.0122878445        0.00
+        4        PCG       F         0.83E+00      0.0122878445        0.01
         5        PCG       F         0.66E+00      0.0024725694        0.01
         6        PCG       F         0.61E+00      0.0001900733        0.01
         7        PCG       F         0.10E+01      0.0000155543        0.01
@@ -762,9 +762,9 @@
        10        PCG       F         0.95E+00      0.0000001063        0.01
        11        PCG       F         0.53E+00      0.0000000076        0.01
        12        PCG       F         0.94E+00      0.0000000008        0.01
-       13        PCG       F         0.75E+00      0.0000000001        0.01
-       14        PCG       F         0.71E+00      0.0000000000        0.01
-  The linear solver converged in   14 iterations.                           0.01
+       13        PCG       F         0.75E+00      0.0000000001        0.02
+       14        PCG       F         0.71E+00      0.0000000000        0.02
+  The linear solver converged in   14 iterations.                           0.02
          Store the psi1 vector for the calculation of the response current density 
 
  LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-3.lr>
@@ -810,7 +810,7 @@
         2        PCG       F         0.85E+00      0.5171179879        0.00
         3        PCG       F         0.60E+00      0.0363418954        0.00
         4        PCG       F         0.65E+00      0.0024883970        0.00
-        5        PCG       F         0.99E+00      0.0005069678        0.01
+        5        PCG       F         0.99E+00      0.0005069678        0.00
         6        PCG       F         0.49E+00      0.0000630801        0.01
         7        PCG       F         0.91E+00      0.0000089025        0.01
         8        PCG       F         0.86E+00      0.0000014513        0.01
@@ -831,7 +831,7 @@
         2        PCG       F         0.10E+01      0.0202924998        0.00
         3        PCG       F         0.48E+00      0.0026207228        0.00
         4        PCG       F         0.99E+00      0.0005536976        0.00
-        5        PCG       F         0.69E+00      0.0000932417        0.01
+        5        PCG       F         0.69E+00      0.0000932417        0.00
         6        PCG       F         0.66E+00      0.0000151113        0.01
         7        PCG       F         0.80E+00      0.0000028013        0.01
         8        PCG       F         0.55E+00      0.0000002005        0.01
@@ -851,7 +851,7 @@
         2        PCG       F         0.10E+01      0.1612937368        0.00
         3        PCG       F         0.60E+00      0.0257870230        0.00
         4        PCG       F         0.77E+00      0.0051095510        0.00
-        5        PCG       F         0.70E+00      0.0008979110        0.01
+        5        PCG       F         0.70E+00      0.0008979110        0.00
         6        PCG       F         0.58E+00      0.0001167384        0.01
         7        PCG       F         0.96E+00      0.0000095223        0.01
         8        PCG       F         0.56E+00      0.0000015343        0.01
@@ -871,8 +871,8 @@
         1        PCG       F         0.00E+00      2.7363161499        0.00
         2        PCG       F         0.10E+01      0.1299916148        0.00
         3        PCG       F         0.68E+00      0.0168095431        0.00
-        4        PCG       F         0.55E+00      0.0018993875        0.01
-        5        PCG       F         0.76E+00      0.0003997266        0.01
+        4        PCG       F         0.55E+00      0.0018993875        0.00
+        5        PCG       F         0.76E+00      0.0003997266        0.00
         6        PCG       F         0.63E+00      0.0000543240        0.01
         7        PCG       F         0.99E+00      0.0000115165        0.01
         8        PCG       F         0.60E+00      0.0000017311        0.01
@@ -893,7 +893,7 @@
         2        PCG       F         0.99E+00      0.0526510954        0.00
         3        PCG       F         0.75E+00      0.0010974948        0.00
         4        PCG       F         0.56E+00      0.0001343720        0.00
-        5        PCG       F         0.81E+00      0.0000137675        0.01
+        5        PCG       F         0.81E+00      0.0000137675        0.00
         6        PCG       F         0.49E+00      0.0000019251        0.01
         7        PCG       F         0.11E+01      0.0000003096        0.01
         8        PCG       F         0.66E+00      0.0000000360        0.01
@@ -910,7 +910,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0000223154        0.00
         2        PCG       F         0.10E+01      0.0000012884        0.00
-        3        PCG       F         0.59E+00      0.0000002052        0.00
+        3        PCG       F         0.59E+00      0.0000002052        0.01
         4        PCG       F         0.77E+00      0.0000000422        0.01
         5        PCG       F         0.70E+00      0.0000000074        0.01
         6        PCG       F         0.60E+00      0.0000000009        0.01
@@ -925,8 +925,8 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      3.1475011615        0.00
         2        PCG       F         0.10E+01      0.1157471215        0.00
-        3        PCG       F         0.68E+00      0.0146692038        0.00
-        4        PCG       F         0.61E+00      0.0012752911        0.00
+        3        PCG       F         0.68E+00      0.0146692038        0.01
+        4        PCG       F         0.61E+00      0.0012752911        0.01
         5        PCG       F         0.71E+00      0.0002747778        0.01
         6        PCG       F         0.56E+00      0.0000240883        0.01
         7        PCG       F         0.11E+01      0.0000056496        0.01
@@ -1023,7 +1023,7 @@ calculate_jrho_atom_coeff: nbr_dbl=0.12E+05
  marketing flops                    28.696000E+06
  -------------------------------------------------------------------------------
  # multiplications                           1964
- max memory usage/rank               1.468449E+09
+ max memory usage/rank             920.506368E+06
  # max total images/rank                        2
  # max 3D layers                                1
  # MPI messages exchanged                    3928
@@ -1089,43 +1089,43 @@ calculate_jrho_atom_coeff: nbr_dbl=0.12E+05
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                            224     0.000     0.000     0.079     0.101
- 2d_local                           104     0.000     0.000     0.047     0.059
- 1d_local                           104     0.000     0.000     0.027     0.035
- 2d_l_bw_o_60_60_30                  28     0.025     0.032     0.025     0.032
- 2d_l_fw_o_60_60_30                  28     0.018     0.023     0.018     0.023
- 1d_l_fw_o_60_1800                   28     0.014     0.017     0.014     0.017
- 1d_l_bw_o_60_1800                   28     0.011     0.016     0.011     0.016
- register_2d_local                    8     0.000     0.000     0.005     0.007
- 2d_l_fw_o_36_36_18                  13     0.002     0.003     0.002     0.003
+ library                            224     0.000     0.000     0.089     0.091
+ 2d_local                           104     0.000     0.000     0.056     0.057
+ 2d_l_bw_o_60_60_30                  28     0.030     0.030     0.030     0.030
+ 1d_local                           104     0.000     0.000     0.026     0.027
+ 2d_l_fw_o_60_60_30                  28     0.022     0.023     0.022     0.023
+ 1d_l_fw_o_60_1800                   28     0.012     0.013     0.012     0.013
+ 1d_l_bw_o_60_1800                   28     0.012     0.012     0.012     0.012
+ register_2d_local                    8     0.000     0.000     0.006     0.006
+ 2d_l_fw_o_36_36_18                  13     0.003     0.003     0.003     0.003
  register_2d_l_fw_o_36_36_18          1     0.002     0.002     0.002     0.002
- 1d_l_fw_o_36_649                    13     0.001     0.002     0.001     0.002
- register_2d_l_bw_o_36_36_18          1     0.001     0.001     0.001     0.001
- register_2d_l_bw_o_60_60_30          1     0.001     0.001     0.001     0.001
+ register_2d_l_bw_o_36_36_18          1     0.002     0.002     0.002     0.002
  register_2d_l_fw_o_60_60_30          1     0.001     0.001     0.001     0.001
+ 1d_l_fw_o_36_649                    13     0.000     0.001     0.000     0.001
+ register_2d_l_bw_o_60_60_30          1     0.001     0.001     0.001     0.001
  2d_l_bw_o_36_36_18                   3     0.001     0.001     0.001     0.001
- register_1d_local                    8     0.000     0.000     0.000     0.001
- 1d_l_bw_o_36_649                     3     0.000     0.000     0.000     0.000
+ register_1d_local                    8     0.000     0.000     0.001     0.001
  register_2d_l_fw_o_20_20_10          1     0.000     0.000     0.000     0.000
  register_2d_l_fw_o_12_12_6           1     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_36_649                     3     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_36_649            1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_36_649            1     0.000     0.000     0.000     0.000
  2d_l_fw_o_20_20_10                  13     0.000     0.000     0.000     0.000
- register_1d_l_fw_o_60_1800           1     0.000     0.000     0.000     0.000
- 1d_l_fw_o_20_201                    13     0.000     0.000     0.000     0.000
  2d_l_fw_o_12_12_6                   13     0.000     0.000     0.000     0.000
- register_1d_l_bw_o_60_1800           1     0.000     0.000     0.000     0.000
+ 1d_l_fw_o_20_201                    13     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_60_1800           1     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_12_12_6           1     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_20_20_10          1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_60_1800           1     0.000     0.000     0.000     0.000
  2d_l_bw_o_20_20_10                   3     0.000     0.000     0.000     0.000
  1d_l_fw_o_12_73                     13     0.000     0.000     0.000     0.000
  1d_l_bw_o_20_201                     3     0.000     0.000     0.000     0.000
  2d_l_bw_o_12_12_6                    3     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_20_201            1     0.000     0.000     0.000     0.000
- register_1d_l_fw_o_12_73             1     0.000     0.000     0.000     0.000
  1d_l_bw_o_12_73                      3     0.000     0.000     0.000     0.000
- register_1d_l_bw_o_12_73             1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_20_201            1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_12_73             1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_12_73             1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -1137,7 +1137,7 @@ calculate_jrho_atom_coeff: nbr_dbl=0.12E+05
  Host                                                 10           4           4
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 660
+ MEMORY| Estimated peak process memory [MiB]                                 216
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1148,7 +1148,7 @@ calculate_jrho_atom_coeff: nbr_dbl=0.12E+05
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group               11
  MP_Bcast              504                  57023.
- MP_Allreduce         4626                    261.
+ MP_Allreduce         4646                    278.
  MP_Sync                12
  MP_Alltoall           125                1666023.
  MP_SendRecv           105                 161813.
@@ -1242,75 +1242,67 @@ calculate_jrho_atom_coeff: nbr_dbl=0.12E+05
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.005    0.005    1.968    1.968
- linres_calculation                   1  2.0    0.000    0.000    1.579    1.579
- linres_calculation_low               1  3.0    0.001    0.001    1.579    1.579
- cp_dbcsr_sm_fm_multiply           1906  6.3    0.011    0.012    0.864    0.884
- current_build_chi_many_centers       3  4.0    0.002    0.002    0.564    0.565
- dbcsr_multiply_generic            1964  8.3    0.029    0.032    0.523    0.535
- cp_dbcsr_sm_fm_multiply_core      1906  7.3    0.002    0.002    0.498    0.511
- current_response                     1  4.0    0.001    0.001    0.497    0.497
- linres_solver                       36  5.0    0.008    0.014    0.460    0.461
- apply_op                           398  6.0    0.001    0.001    0.358    0.361
- apply_op_1                         398  7.0    0.001    0.001    0.357    0.361
- dbcsr_complete_redistribute       4257  8.5    0.059    0.064    0.279    0.321
- qs_energies                          1  2.0    0.000    0.000    0.299    0.299
- make_m2s                          3928  9.3    0.015    0.016    0.254    0.259
- current_build_current                3  4.0    0.009    0.010    0.244    0.244
- scf_env_do_scf                       1  3.0    0.000    0.000    0.237    0.237
- fft_wrap_pw1pw2                    104  8.5    0.001    0.001    0.227    0.234
- qs_ks_update_qs_env                  4  5.0    0.000    0.000    0.225    0.225
- rebuild_ks_matrix                    3  6.0    0.000    0.000    0.224    0.224
- qs_ks_build_kohn_sham_matrix         3  7.0    0.001    0.001    0.224    0.224
- fft3d_ps                           104 10.5    0.095    0.123    0.197    0.215
- calculate_jrho_resp                  9  5.0    0.107    0.120    0.206    0.207
- copy_dbcsr_to_fm                  1921  7.3    0.008    0.008    0.194    0.206
- fft_wrap_pw1pw2_130                 56 10.0    0.004    0.005    0.200    0.201
- density_rs2pw                       13  6.2    0.000    0.001    0.176    0.192
- make_images                       3928 10.3    0.037    0.040    0.186    0.188
- copy_fm_to_dbcsr                  2340  7.6    0.004    0.004    0.150    0.173
- nmr_shift                            3  4.0    0.000    0.000    0.165    0.165
- multiply_cannon                   1964  9.3    0.055    0.062    0.152    0.155
- gsum_shift_pwgrid                    9  5.0    0.137    0.148    0.151    0.151
- scf_env_do_scf_inner_loop            2  4.0    0.000    0.000    0.140    0.140
- mp_alltoall_z22v                   104 12.5    0.082    0.135    0.082    0.135
- build_local_moments_der_matrix      30  5.0    0.117    0.133    0.117    0.133
- qs_vxc_create                        3  8.0    0.000    0.000    0.123    0.124
- xc_vxc_pw_create                     3  9.0    0.002    0.002    0.123    0.124
- mp_alltoall_i22                   4261  9.5    0.061    0.112    0.061    0.112
- qs_rho_update_rho_low                4  4.8    0.000    0.000    0.101    0.101
- calculate_rho_elec                   4  5.8    0.001    0.001    0.100    0.100
- init_scf_loop                        1  4.0    0.000    0.000    0.097    0.097
- yz_to_x                             67 11.0    0.006    0.007    0.057    0.086
- xc_rho_set_and_dset_create           3 10.0    0.012    0.018    0.077    0.081
- transfer_rs2pw                      55  7.4    0.000    0.001    0.059    0.079
- transfer_rs2pw_130                  16  8.8    0.013    0.016    0.052    0.071
- dbcsr_create_new                 28641 10.0    0.045    0.049    0.061    0.068
- mp_sendrecv_dv                      55  9.4    0.043    0.066    0.043    0.066
- parallel_gemm_fm_gemm             2916  7.4    0.001    0.002    0.060    0.061
- cp_fm_gemm                        2916  8.4    0.058    0.060    0.058    0.060
- make_images_data                  3928 11.3    0.020    0.022    0.055    0.059
- x_to_yz                             37 12.4    0.008    0.012    0.038    0.058
- p_env_psi0_changed                   1  4.0    0.000    0.000    0.058    0.058
- init_scf_run                         1  3.0    0.000    0.000    0.057    0.058
- scf_env_initial_rho_setup            1  4.0    0.000    0.000    0.057    0.057
- create_qs_kind_set                   1  2.0    0.000    0.000    0.052    0.052
- read_qs_kind                         2  3.0    0.021    0.025    0.052    0.052
- xc_pw_divergence                     3 10.0    0.003    0.004    0.042    0.048
- dbcsr_finalize                    6275  9.4    0.009    0.009    0.042    0.046
- sum_up_and_integrate                 3  8.0    0.000    0.000    0.044    0.045
- integrate_v_rspace                   3  9.0    0.000    0.000    0.043    0.044
- multiply_cannon_loop              1964 10.3    0.008    0.009    0.041    0.043
- make_images_sizes                 3928 11.3    0.002    0.002    0.026    0.043
- mp_alltoall_i44                   3928 12.3    0.024    0.041    0.024    0.041
- dbcsr_make_images_dense           1832  9.1    0.006    0.006    0.038    0.041
+ CP2K                                 1  1.0    0.009    0.009    2.039    2.039
+ linres_calculation                   1  2.0    0.000    0.000    1.732    1.733
+ linres_calculation_low               1  3.0    0.001    0.001    1.732    1.733
+ cp_dbcsr_sm_fm_multiply           1906  6.3    0.012    0.012    0.930    0.934
+ current_build_chi_many_centers       3  4.0    0.002    0.003    0.581    0.582
+ dbcsr_multiply_generic            1964  8.3    0.032    0.033    0.560    0.561
+ current_response                     1  4.0    0.001    0.001    0.558    0.558
+ cp_dbcsr_sm_fm_multiply_core      1906  7.3    0.002    0.002    0.540    0.541
+ linres_solver                       36  5.0    0.009    0.016    0.509    0.510
+ apply_op                           398  6.0    0.001    0.001    0.400    0.403
+ apply_op_1                         398  7.0    0.001    0.001    0.399    0.403
+ dbcsr_complete_redistribute       4257  8.5    0.064    0.067    0.292    0.295
+ current_build_current                3  4.0    0.009    0.010    0.275    0.276
+ make_m2s                          3928  9.3    0.016    0.016    0.273    0.273
+ calculate_jrho_resp                  9  5.0    0.111    0.122    0.234    0.235
+ copy_dbcsr_to_fm                  1921  7.3    0.008    0.008    0.209    0.210
+ fft_wrap_pw1pw2                    104  8.5    0.001    0.001    0.205    0.207
+ make_images                       3928 10.3    0.040    0.042    0.201    0.202
+ qs_energies                          1  2.0    0.000    0.000    0.199    0.199
+ nmr_shift                            3  4.0    0.000    0.000    0.197    0.197
+ fft_wrap_pw1pw2_130                 56 10.0    0.006    0.006    0.181    0.185
+ qs_ks_update_qs_env                  4  5.0    0.000    0.000    0.175    0.175
+ rebuild_ks_matrix                    3  6.0    0.000    0.000    0.175    0.175
+ qs_ks_build_kohn_sham_matrix         3  7.0    0.001    0.001    0.175    0.175
+ gsum_shift_pwgrid                    9  5.0    0.150    0.167    0.170    0.172
+ density_rs2pw                       13  6.2    0.001    0.001    0.160    0.169
+ scf_env_do_scf                       1  3.0    0.000    0.000    0.165    0.165
+ fft3d_ps                           104 10.5    0.110    0.113    0.165    0.165
+ multiply_cannon                   1964  9.3    0.060    0.061    0.163    0.164
+ copy_fm_to_dbcsr                  2340  7.6    0.004    0.004    0.155    0.157
+ build_local_moments_der_matrix      30  5.0    0.117    0.124    0.117    0.124
+ qs_vxc_create                        3  8.0    0.000    0.000    0.103    0.103
+ xc_vxc_pw_create                     3  9.0    0.001    0.001    0.103    0.103
+ scf_env_do_scf_inner_loop            2  4.0    0.000    0.000    0.099    0.099
+ dbcsr_create_new                 28641 10.0    0.049    0.050    0.067    0.069
+ p_env_psi0_changed                   1  4.0    0.000    0.000    0.066    0.066
+ init_scf_loop                        1  4.0    0.000    0.000    0.066    0.066
+ qs_rho_update_rho_low                4  4.8    0.000    0.000    0.065    0.065
+ calculate_rho_elec                   4  5.8    0.001    0.001    0.063    0.063
+ parallel_gemm_fm_gemm             2916  7.4    0.002    0.002    0.061    0.063
+ mp_alltoall_i22                   4261  9.5    0.055    0.063    0.055    0.063
+ cp_fm_gemm                        2916  8.4    0.059    0.062    0.059    0.062
+ create_qs_kind_set                   1  2.0    0.000    0.000    0.062    0.062
+ read_qs_kind                         2  3.0    0.022    0.025    0.062    0.062
+ make_images_data                  3928 11.3    0.022    0.022    0.061    0.061
+ xc_rho_set_and_dset_create           3 10.0    0.011    0.012    0.059    0.059
+ multiply_cannon_loop              1964 10.3    0.009    0.010    0.046    0.049
+ dbcsr_finalize                    6275  9.4    0.009    0.010    0.045    0.048
+ transfer_rs2pw                      55  7.4    0.000    0.000    0.036    0.047
+ parser_read_line                 11849  4.0    0.004    0.005    0.039    0.042
+ xc_pw_divergence                     3 10.0    0.005    0.005    0.041    0.042
+ transfer_rs2pw_130                  16  8.8    0.014    0.014    0.031    0.041
+ mp_cart_sub                       3836  9.3    0.041    0.041    0.041    0.041
+ dbcsr_make_images_dense           1832  9.1    0.006    0.006    0.040    0.041
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 1
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 18:10:44.593
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 22:04:34.384
  ***** ** ***  *** **   PROGRAM RAN ON                                    login3
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                               1428374
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1087578
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

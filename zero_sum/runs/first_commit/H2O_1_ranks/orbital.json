@@ -1,0 +1,10 @@
+{
+ "orbital": 3,
+ "sum": -4.67220803018753e-09,
+ "largest_coefficient": 0.41528972869539155,
+ "largest_response": 0.0635512989147511,
+ "same_sign_reference_used_sign": 1.0,
+ "same_sign_restarted_used_sign": 1.0,
+ "changed_sign_reference_used_sign": -1.0,
+ "changed_sign_restarted_used_sign": -1.0
+}

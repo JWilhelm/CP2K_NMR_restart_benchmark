@@ -25,9 +25,9 @@ because the number of columns in the file was compared with the number of all oc
 ## The fix
 
 A file of (dk-dl) x p holds only the states of centre k of each response function, so its residual cannot be computed and it cannot
-be solved again. The files now also contain `EPS` and, for every orbital, its centre and the sum of mu/nao*C_mu over its coefficients
-C_mu, which changes with the order and the sign of the orbitals, and the order in which the centres are solved. A file is used only
-if these numbers agree with the present calculation and its `EPS` was not larger. Files of older versions lack them and are not used.
+be solved again. The files now also contain `EPS`, all coefficients of the orbitals, their centres and the order in which the centres
+are solved. A file is used only if these numbers agree with the present calculation and its `EPS` was not larger. Files of older versions
+lack them and are not used.
 
 ## Test set
 
@@ -52,6 +52,23 @@ All cases: [table_all_cases.md](table_all_cases.md). The seven cases that were r
 from file, `ORBITAL_CENTER COMMON` (no response to (dk-dl) x p), the two polarisabilities (solved again) and the spin-spin coupling
 (does not read a file).
 
+## Sign change of one orbital (added after the review of the pull request)
+
+The first version of the fix stored for every orbital, in addition to its centre, only one number: the sum over mu of mu/nao*C_mu. A
+reviewer pointed out that this number is zero for some orbitals, and then does not tell C from -C. `sign_of_an_orbital_with_zero_sum.py`
+turns H2O, NH3 and CH2O until the sum is zero for one localized orbital (below 1E-8), changes the sign of this orbital in the file of
+the localized orbitals (`LOCALIZE%RESTART T`) and compares the restarted calculation with a calculation without response files, on 1, 2
+and 4 MPI ranks. In nine of the 18 cases the sign is not changed: there the files must be used.
+
+| | wrong | files used where the sign is the same |
+|---|---|---|
+| the current CP2K master | 9 of 18 (6 to 20 ppm) | 9 of 9 |
+| first version of the fix (one number per orbital) | 9 of 18 (6 to 20 ppm) | 9 of 9 |
+| with the fix (all coefficients) | 0 of 18 (at most 0.013 ppm) | 9 of 9 |
+
+All cases: [table_sign_of_an_orbital_with_zero_sum.md](table_sign_of_an_orbital_with_zero_sum.md), files in `zero_sum/`. Rejecting the
+files whenever the sum is nearly zero would also have been right, but would have refused the nine valid files.
+
 ## What changed while the benchmark was made
 
 * In the first version the reference started from atomic densities instead of the wave function of `first_run`. Shieldings and g
@@ -62,7 +79,8 @@ from file, `ORBITAL_CENTER COMMON` (no response to (dk-dl) x p), the two polaris
   `FULL_SINGLE_INVERSE`). All runs were repeated with the reference that reads the wave function, so that both runs start equally.
 * A first version of the fix tested the residual of the response to p_x read from the file. It was right in the first 32 cases, but
   it would accept files written with other orbital centres. It was replaced by the comparison described above and all cases
-  were run again; a third time after the order of the centres was added to the comparison.
+  were run again; a third time after the order of the centres was added to the comparison; a fourth time, for all 34 cases, after
+  the weighted sum was replaced by all coefficients (these are the runs in `runs/pull_request`).
 * `h2o_gapw_stopped_after_rxp_0.05A` first copied files of another run into the folder; now the calculation is really stopped after
   the responses to r x p are written.
 
@@ -73,6 +91,9 @@ python3 make_inputs.py
 ./run_all.sh <cp2k.psmp> current_CP2K_master 2     # 2 cases at the same time, 2 MPI ranks each
 ./run_all.sh <cp2k.psmp of the pull request> pull_request 2
 python3 make_table.py current_CP2K_master pull_request
+python3 sign_of_an_orbital_with_zero_sum.py geometry <cp2k.psmp>
+python3 sign_of_an_orbital_with_zero_sum.py run <version> <cp2k.psmp>     # for every version
+python3 sign_of_an_orbital_with_zero_sum.py table current_CP2K_master first_commit pull_request
 ```
 
 Versions: CP2K master of 22 December 2026 (45d27ec), pull request built on aba92eb (no change of the response code between the

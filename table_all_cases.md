@@ -11,7 +11,7 @@
 | h2o_dimer_gapw_0.05A | NMR | **28.3966 ppm** | 0.0045 ppm | 422 / 73 | 422 / 427 |
 | h2o_dimer_gapw_same_geometry | NMR | **20.7546 ppm** | 0.0048 ppm | 398 / 72 | 398 / 402 |
 | h2o_dimer_gapw_same_geometry_localized_orbitals_read | NMR | 0.0086 ppm | 0.0086 ppm | 498 / 9 | 498 / 9 |
-| h2o_dimer_gapw_stopped_in_dxp | NMR | **0.4249 ppm** | 0.0044 ppm | 498 / 115 | 498 / 391 |
+| h2o_dimer_gapw_stopped_in_dxp | NMR | **0.4249 ppm** | 0.0030 ppm | 498 / 115 | 498 / 375 |
 | h2o_dimer_gapw_two_molecules_0.05A | NMR | **no result (54 / 0 values)** | 0.0049 ppm | 544 / 0 | 544 / 566 |
 | h2o_gapw_0.01A | NMR | **13.6820 ppm** | 0.0064 ppm | 202 / 59 | 202 / 203 |
 | h2o_gapw_0.05A | NMR | **10.1313 ppm** | 0.0069 ppm | 195 / 56 | 195 / 196 |

@@ -18,10 +18,10 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 18:21:35.363
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 22:07:17.485
  ***** ** ***  *** **   PROGRAM STARTED ON                                login3
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                               2607984
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1108175
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
@@ -29,7 +29,7 @@
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 17:51:24
+ CP2K| Program compiled at                                   2026-12-22 22:00:08
  CP2K| Program compiled on                                                login3
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
@@ -67,12 +67,12 @@
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
  MEMORY| MemTotal            526935252     526935252     526935252     526935252
- MEMORY| MemFree             256003484     256003484     256003484     256003484
+ MEMORY| MemFree             206316860     206316860     206316860     206316860
  MEMORY| Buffers                   176           176           176           176
- MEMORY| Cached              128065176     128065176     128065176     128065176
- MEMORY| Slab                 34437064      34437064      34437064      34437064
- MEMORY| SReclaimable         29735388      29735388      29735388      29735388
- MEMORY| MemLikelyFree       403544364     403544364     403544364     403544364
+ MEMORY| Cached              148100112     148100112     148100112     148100112
+ MEMORY| Slab                 38984020      38984020      38984020      38984020
+ MEMORY| SReclaimable         33860004      33860004      33860004      33860004
+ MEMORY| MemLikelyFree       377777300     377777300     377777300     377777300
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -294,7 +294,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.3437977334        0.00
         2        PCG       F         0.99E+00      0.0345917712        0.00
-        3        PCG       F         0.51E+00      0.0040563751        0.01
+        3        PCG       F         0.51E+00      0.0040563751        0.00
         4        PCG       F         0.83E+00      0.0004044934        0.01
         5        PCG       F         0.11E+01      0.0000220511        0.01
         6        PCG       F         0.94E+00      0.0000047600        0.01
@@ -310,7 +310,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.3219088047        0.00
         2        PCG       F         0.88E+00      0.0514746748        0.00
-        3        PCG       F         0.51E+00      0.0034718107        0.00
+        3        PCG       F         0.51E+00      0.0034718107        0.01
         4        PCG       F         0.72E+00      0.0001166292        0.01
         5        PCG       F         0.95E+00      0.0000081899        0.01
         6        PCG       F         0.67E+00      0.0000010718        0.01
@@ -342,7 +342,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0786070267        0.00
         2        PCG       F         0.80E+00      0.0141235834        0.00
-        3        PCG       F         0.60E+00      0.0004150185        0.01
+        3        PCG       F         0.60E+00      0.0004150185        0.00
         4        PCG       F         0.77E+00      0.0000270668        0.01
         5        PCG       F         0.77E+00      0.0000066271        0.01
         6        PCG       F         0.57E+00      0.0000003500        0.01
@@ -374,7 +374,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0377225648        0.00
         2        PCG       F         0.10E+01      0.0002712754        0.00
-        3        PCG       F         0.77E+00      0.0000702450        0.01
+        3        PCG       F         0.77E+00      0.0000702450        0.00
         4        PCG       F         0.57E+00      0.0000025883        0.01
         5        PCG       F         0.76E+00      0.0000000547        0.01
         6        PCG       F         0.11E+01      0.0000000060        0.01
@@ -444,7 +444,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0001605156        0.00
         2        PCG       F         0.10E+01      0.0000039340        0.00
-        3        PCG       F         0.57E+00      0.0000005536        0.01
+        3        PCG       F         0.57E+00      0.0000005536        0.00
         4        PCG       F         0.65E+00      0.0000000515        0.01
         5        PCG       F         0.80E+00      0.0000000016        0.01
         6        PCG       F         0.77E+00      0.0000000004        0.01
@@ -478,7 +478,7 @@
   ------------------------------------------------------------------------------
         1        PCG       F         0.00E+00      0.0836020366        0.00
         2        PCG       F         0.10E+01      0.0016217310        0.00
-        3        PCG       F         0.63E+00      0.0002328086        0.01
+        3        PCG       F         0.63E+00      0.0002328086        0.00
         4        PCG       F         0.60E+00      0.0000242297        0.01
         5        PCG       F         0.76E+00      0.0000004386        0.01
         6        PCG       F         0.68E+00      0.0000000670        0.01
@@ -611,3 +611,14 @@
         9        PCG       F         0.11E+01      0.0000000001        0.01
        10        PCG       F         0.82E+00      0.0000000000        0.01
   The linear solver converged in   10 iterations.                           0.01
+         Store the psi1 vector for the calculation of the response current density 
+
+ LINRES| Writing response functions to the restart file <response-RESTART-nmr_dxp-3.lr>
+         Response to the perturbation operator (dk-dl)xp for -state-    5 in dir. z
+
+  Iteration    Method   Restart      Stepsize      Convergence         Time
+  ------------------------------------------------------------------------------
+        1        PCG       F         0.00E+00      0.3579268057        0.00
+        2        PCG       F         0.10E+01      0.0295453752        0.00
+        3        PCG       F         0.51E+00      0.0035861690        0.01
+        4        PCG       F         0.90E+00      0.0005174558        0.01
