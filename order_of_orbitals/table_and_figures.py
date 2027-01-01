@@ -89,7 +89,7 @@ def main():
     with open(os.path.join(HERE, "accuracy", "table.md"), "w") as f:
         f.write("Largest error of a tensor element against the iterations of the solver\n\n| system | EPS | iterations, current CP2K master | error (ppm) "
                 "| iterations, preconditioner | error (ppm) |\n|---|---|---|---|---|---|\n")
-        for system in ("water32", "tempo_epr", "no2_epr", "no_epr"):
+        for system in ("quartz72", "water32", "tempo_epr", "no2_epr", "no_epr"):
             folders = [os.path.basename(x)[4:] for x in glob.glob(os.path.join(HERE, "accuracy", system, "preconditioner", "EPS_*"))]
             folders.sort(key=float, reverse=True)
             exact = tensor(system, "preconditioner", folders[-1])
@@ -100,23 +100,32 @@ def main():
                     f.write(f" {total_iterations(system, version, eps)} | {error:.3f} |")
                 f.write("\n")
 
-    systems = [("water32", "Liquid water\n(NMR, 32 H$_2$O)"), ("tempo_epr", "TEMPO radical\n(EPR, 29 atoms)"),
-               ("no2_epr", "NO$_2$\n(EPR)"), ("no_epr", "NO\n(EPR)")]
-    fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.0), constrained_layout=True)
+    systems = [("quartz72", "Quartz\n(NMR)"), ("water32", "Water\n(NMR)"), ("tempo_epr", "TEMPO\n(EPR)"), ("no2_epr", "NO$_2$\n(EPR)"),
+               ("no_epr", "NO\n(EPR)")]
+    tight = {"quartz72": "1E-9", "water32": "1E-10"}
+    fig, axes = plt.subplots(1, 3, figsize=(9.0, 3.0), constrained_layout=True, width_ratios=[5, 5, 2.6])
     data = {}
     for system, _ in systems:
-        exact = tensor(system, "preconditioner", "1E-10" if system == "water32" else "1E-11")
+        exact = tensor(system, "preconditioner", tight.get(system, "1E-11"))
         for version in ("current_CP2K_master", "preconditioner"):
             error = max(abs(a - b) for a, b in zip(tensor(system, version, "1E-6"), exact))
             data[system, version] = iterations(system, version, "1E-6"), error
             print(system, version, *data[system, version])
-    for k, (ax, unit, step, top, title) in enumerate(((axes[0], "Solver iterations per linear equation", 5, 15, "(a) Iterations"),
-                                                      (axes[1], "Largest error of a tensor element (ppm)", 20, 100, "(b) Error"))):
-        bars(ax, [s[1].replace("\n(", "\n(") for s in systems],
-             [(label, [data[s[0], version][k] for s in systems])
+    times = [("quartz72", "Quartz\n(128 cores)", "accuracy/quartz72/{}/EPS_1E-6"), ("water32", "Water\n(16 cores)", "timing/water32/{}_first")]
+    for system, _, folder in times:
+        for version in ("current_CP2K_master", "preconditioner"):
+            text = gzip.open(os.path.join(HERE, folder.format(version), "run.out.gz"), "rt", errors="replace").read()
+            data[system, version] += (float(re.findall(r"^ CP2K  .*\s(\S+)$", text, re.M)[-1]),)
+            print(system, version, *data[system, version])
+    for k, (ax, groups, unit, step, top, digits, title) in enumerate(
+            ((axes[0], systems, "Solver iterations per linear equation", 10, 40, 1, "(a) Iterations"),
+             (axes[1], systems, "Largest error of a tensor element (ppm)", 20, 100, 1, "(b) Error"),
+             (axes[2], [t[:2] for t in times], "Total run time (s)", 200, 1000, 0, "(c) Run time"))):
+        bars(ax, [s[1] for s in groups],
+             [(label, [data[s[0], version][k] for s in groups])
               for label, version in (("Current CP2K master", "current_CP2K_master"), ("This pull request", "preconditioner"))],
-             ["#c0392b", "#1e8449"], unit, step, top, digits=1)
-        ax.tick_params(axis="x", labelsize=7)
+             ["#c0392b", "#1e8449"], unit, step, top, digits=digits)
+        ax.tick_params(axis="x", labelsize=7.5)
         ax.set_title(title, loc="left", fontsize=9)
     axes[0].legend(loc="upper right", **LEGEND)
     fig.savefig(os.path.join(HERE, "preconditioner.png"), dpi=200)

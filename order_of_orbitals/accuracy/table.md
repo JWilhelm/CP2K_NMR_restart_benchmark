@@ -2,6 +2,8 @@ Largest error of a tensor element against the iterations of the solver
 
 | system | EPS | iterations, current CP2K master | error (ppm) | iterations, preconditioner | error (ppm) |
 |---|---|---|---|---|---|
+| quartz72 | 1E-6 | 39308 | 3.278 | 14407 | 1.922 |
+| quartz72 | 1E-9 | 71184 | 0.083 | 21685 | 0.000 |
 | water32 | 1E-5 | 3978 | 7.892 | 3286 | 1.658 |
 | water32 | 1E-6 | 4815 | 0.631 | 3863 | 0.459 |
 | water32 | 1E-7 | 5678 | 0.404 | 4460 | 0.191 |
