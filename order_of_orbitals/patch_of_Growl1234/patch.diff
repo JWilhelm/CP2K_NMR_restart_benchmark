@@ -1,0 +1,386 @@
+diff --git a/src/qs_linres_current_utils.F b/src/qs_linres_current_utils.F
+index b06d606..708f173 100644
+--- a/src/qs_linres_current_utils.F
++++ b/src/qs_linres_current_utils.F
+@@ -43,6 +43,7 @@ MODULE qs_linres_current_utils
+                                               cp_fm_struct_release,&
+                                               cp_fm_struct_type
+    USE cp_fm_types,                     ONLY: cp_fm_create,&
++                                              cp_fm_get_info,&
+                                               cp_fm_release,&
+                                               cp_fm_set_all,&
+                                               cp_fm_to_fm,&
+@@ -1073,6 +1074,35 @@ CONTAINS
+                END IF
+             END DO
+          END DO
++
++         ! Fix the orbital signs before building the response so they are reproducible on restart.
++         ! Make the largest coefficient in magnitude positive, breaking near ties by global AO index.
++         BLOCK
++            INTEGER :: ncol, nrow
++            INTEGER, ALLOCATABLE :: first(:, :)
++            INTEGER, POINTER :: rows(:), cols(:)
++            REAL(dp), ALLOCATABLE :: peak(:)
++            REAL(dp), CONTIGUOUS, POINTER :: coeff(:, :)
++
++            CALL cp_fm_get_info(current_env%psi0_order(ispin), nrow_local=nrow, ncol_local=ncol, &
++                                row_indices=rows, col_indices=cols, local_data=coeff)
++            ALLOCATE (peak(nstate_list(ispin)), first(2, nstate_list(ispin)))
++            peak = 0.0_dp
++            DO j = 1, ncol
++               peak(cols(j)) = MAXVAL(ABS(coeff(:nrow, j)))
++            END DO
++            CALL para_env%max(peak)
++            peak = peak*(1.0_dp - SQRT(EPSILON(1.0_dp)))
++
++            first = HUGE(0)
++            DO j = 1, ncol
++               k = cols(j)
++               first(1, k) = MINVAL(rows(:nrow), MASK=coeff(:nrow, j) >= peak(k))
++               first(2, k) = MINVAL(rows(:nrow), MASK=coeff(:nrow, j) <= -peak(k))
++            END DO
++            CALL para_env%min(first)
++            CALL cp_fm_column_scale(current_env%psi0_order(ispin), MERGE(1.0_dp, -1.0_dp, first(1, :) <= first(2, :)))
++         END BLOCK
+       END DO
+       !
+       !
+diff --git a/src/qs_loc_methods.F b/src/qs_loc_methods.F
+index 9c6c76c..b3b29b1 100644
+--- a/src/qs_loc_methods.F
++++ b/src/qs_loc_methods.F
+@@ -182,8 +182,7 @@ CONTAINS
+ 
+       INTEGER                                            :: handle, max_iter, nao, nmoloc, out_each, &
+                                                             output_unit, sweeps
+-      LOGICAL                                            :: converged, crazy_use_diag, &
+-                                                            do_jacobi_refinement, my_do_mixed
++      LOGICAL                                            :: converged, crazy_use_diag, do_jacobi
+       REAL(dp)                                           :: crazy_scale, eps_localization, &
+                                                             max_crazy_angle, start_time, &
+                                                             target_time
+@@ -207,79 +206,42 @@ CONTAINS
+       out_each = qs_loc_env%localized_wfn_control%out_each
+       target_time = qs_loc_env%target_time
+       start_time = qs_loc_env%start_time
+-      do_jacobi_refinement = qs_loc_env%localized_wfn_control%jacobi_refinement
+-      my_do_mixed = qs_loc_env%localized_wfn_control%do_mixed
+ 
+       CALL centers_spreads_berry(qs_loc_env, nmoloc, cell, weights, &
+                                  ispin, print_loc_section, zij=zij_fm_set, only_initial_out=.TRUE.)
+ 
+       sweeps = 0
++      do_jacobi = .FALSE.
+ 
+       SELECT CASE (method)
+       CASE (do_loc_jacobi)
+-         CALL jacobi_rotations(weights, zij_fm_set, vectors, para_env, max_iter=max_iter, &
+-                               eps_localization=eps_localization, sweeps=sweeps, &
+-                               out_each=out_each, target_time=target_time, start_time=start_time, &
+-                               restricted=restricted)
++         do_jacobi = .TRUE.
+       CASE (do_loc_gapo)
+-         IF (my_do_mixed) THEN
+-            IF (nextra > 0) THEN
+-               IF (PRESENT(guess_mos)) THEN
+-                  CALL jacobi_cg_edf_ls(para_env, weights, zij_fm_set, vectors, max_iter, &
+-                                        eps_localization, sweeps, out_each, nextra, &
+-                                        qs_loc_env%localized_wfn_control%do_cg_po, &
+-                                        nmo=nmo, vectors_2=vectors_2, mos_guess=guess_mos)
+-               ELSE
+-                  CALL jacobi_cg_edf_ls(para_env, weights, zij_fm_set, vectors, max_iter, &
+-                                        eps_localization, sweeps, out_each, nextra, &
+-                                        qs_loc_env%localized_wfn_control%do_cg_po, &
+-                                        nmo=nmo, vectors_2=vectors_2)
+-               END IF
+-            ELSE
+-               CALL jacobi_cg_edf_ls(para_env, weights, zij_fm_set, vectors, max_iter, &
+-                                     eps_localization, sweeps, out_each, 0, &
+-                                     qs_loc_env%localized_wfn_control%do_cg_po)
+-            END IF
+-         ELSE
+-            CPABORT("GAPO works only with STATES MIXED")
+-         END IF
++         IF (.NOT. qs_loc_env%localized_wfn_control%do_mixed) CPABORT("GAPO works only with STATES MIXED")
++         CALL jacobi_cg_edf_ls(para_env, weights, zij_fm_set, vectors, max_iter, eps_localization, sweeps, &
++                               out_each, nextra, qs_loc_env%localized_wfn_control%do_cg_po, converged, &
++                               nmo=nmo, vectors_2=vectors_2, mos_guess=guess_mos)
+       CASE (do_loc_scdm)
+          ! Decomposition
+          CALL scdm_qrfact(vectors)
+          ! Calculation of Zij
+          CALL zij_matrix(vectors, op_sm_set, zij_fm_set)
+-         IF (do_jacobi_refinement) THEN
++         do_jacobi = qs_loc_env%localized_wfn_control%jacobi_refinement
++         IF (do_jacobi) THEN
+             ! Intermediate spread and centers
+             CALL centers_spreads_berry(qs_loc_env, nmoloc, cell, weights, &
+                                        ispin, print_loc_section, zij=zij_fm_set, only_initial_out=.TRUE.)
+-            CALL jacobi_rotations(weights, zij_fm_set, vectors, para_env, max_iter=max_iter, &
+-                                  eps_localization=eps_localization, sweeps=sweeps, &
+-                                  out_each=out_each, target_time=target_time, start_time=start_time, &
+-                                  restricted=restricted)
+          END IF
+       CASE (do_loc_crazy)
+          CALL crazy_rotations(weights, zij_fm_set, vectors, max_iter=max_iter, max_crazy_angle=max_crazy_angle, &
+                               crazy_scale=crazy_scale, crazy_use_diag=crazy_use_diag, &
+                               eps_localization=eps_localization, iterations=sweeps, converged=converged)
+-         ! Possibly fallback to jacobi if the crazy rotation fails
+-         IF (.NOT. converged) THEN
+-            IF (qs_loc_env%localized_wfn_control%jacobi_fallback) THEN
+-               IF (output_unit > 0) WRITE (output_unit, "(T4,A,I6,/,T4,A)") &
+-                  " Crazy Wannier localization not converged after ", sweeps, &
+-                  " iterations, switching to jacobi rotations"
+-               CALL jacobi_rotations(weights, zij_fm_set, vectors, para_env, max_iter=max_iter, &
+-                                     eps_localization=eps_localization, sweeps=sweeps, &
+-                                     out_each=out_each, target_time=target_time, start_time=start_time, &
+-                                     restricted=restricted)
+-            ELSE
+-               IF (output_unit > 0) WRITE (output_unit, "(T4,A,I6,/,T4,A)") &
+-                  " Crazy Wannier localization not converged after ", sweeps, &
+-                  " iterations, and jacobi_fallback switched off "
+-            END IF
+-         END IF
++         do_jacobi = .NOT. converged .AND. qs_loc_env%localized_wfn_control%jacobi_fallback
++         IF (do_jacobi .AND. output_unit > 0) WRITE (output_unit, "(T4,A,I6,A)") &
++            " Crazy Wannier localization not converged after ", sweeps, " iterations, switching to Jacobi rotations"
+       CASE (do_loc_direct)
+          CALL direct_mini(weights, zij_fm_set, vectors, max_iter=max_iter, &
+-                          eps_localization=eps_localization, iterations=sweeps)
++                          eps_localization=eps_localization, iterations=sweeps, converged=converged)
+       CASE (do_loc_l1_norm_sd)
+          IF (.NOT. cell%orthorhombic) THEN
+             CPABORT("Non-orthorhombic cell with the selected method NYI")
+@@ -295,9 +257,19 @@ CONTAINS
+       CASE DEFAULT
+          CPABORT("Unknown localization method")
+       END SELECT
+-      IF (output_unit > 0) THEN
+-         IF (sweeps <= max_iter) WRITE (output_unit, '(T4,A,I3,A,I6,A)') " Localization  for spin ", ispin, &
+-            " converged in ", sweeps, " iterations"
++
++      IF (do_jacobi) THEN
++         CALL jacobi_rotations(weights, zij_fm_set, vectors, para_env, max_iter, eps_localization, &
++                               sweeps, out_each, target_time, start_time, restricted, converged)
++      END IF
++      IF (output_unit > 0 .AND. sweeps > 0) THEN
++         IF (converged) THEN
++            WRITE (output_unit, '(T4,A,I3,A,I6,A)') " Localization  for spin ", ispin, &
++               " converged in ", sweeps, " iterations"
++         ELSE
++            WRITE (output_unit, '(T4,A,I3,A,I6,A)') " Localization  for spin ", ispin, &
++               " did not converge after ", sweeps, " iterations"
++         END IF
+       END IF
+ 
+       CALL centers_spreads_berry(qs_loc_env, nmoloc, cell, weights, &
+@@ -414,6 +386,8 @@ CONTAINS
+       SELECT CASE (method)
+       CASE (do_loc_jacobi)
+          CALL jacobi_rotation_pipek(zij_fm_set, vectors, sweeps)
++         IF (output_unit > 0) WRITE (output_unit, '(A,I3,A,I6,A)') " Localization  for spin ", ispin, &
++            " converged in ", sweeps, " iterations"
+       CASE (do_loc_gapo)
+          CPABORT("GAPO and Pipek not implemented.")
+       CASE (do_loc_crazy)
+@@ -428,9 +402,6 @@ CONTAINS
+          CPABORT("Unknown localization method")
+       END SELECT
+ 
+-      IF (output_unit > 0) WRITE (output_unit, '(A,I3,A,I6,A)') " Localization  for spin ", ispin, &
+-         " converged in ", sweeps, " iterations"
+-
+       CALL centers_spreads_pipek(qs_loc_env, zij_fm_set, particle_set, ispin, &
+                                  print_loc_section)
+ 
+diff --git a/src/qs_localization_methods.F b/src/qs_localization_methods.F
+index ea2bafb..0758522 100644
+--- a/src/qs_localization_methods.F
++++ b/src/qs_localization_methods.F
+@@ -275,11 +275,12 @@ CONTAINS
+ !> \param target_time ...
+ !> \param start_time ...
+ !> \param restricted ...
++!> \param converged Whether the localization tolerance was reached
+ !> \par History
+ !> \author Joost VandeVondele (02.2010)
+ ! **************************************************************************************************
+    SUBROUTINE jacobi_rotations(weights, zij, vectors, para_env, max_iter, &
+-                               eps_localization, sweeps, out_each, target_time, start_time, restricted)
++                               eps_localization, sweeps, out_each, target_time, start_time, restricted, converged)
+ 
+       REAL(KIND=dp), INTENT(IN)                          :: weights(:)
+       TYPE(cp_fm_type), INTENT(IN)                       :: zij(:, :), vectors
+@@ -290,14 +291,18 @@ CONTAINS
+       INTEGER, INTENT(IN)                                :: out_each
+       REAL(dp)                                           :: target_time, start_time
+       INTEGER                                            :: restricted
++      LOGICAL, INTENT(OUT)                               :: converged
++
++      REAL(dp)                                           :: tolerance
+ 
+       IF (para_env%num_pe == 1) THEN
+          CALL jacobi_rotations_serial(weights, zij, vectors, max_iter, eps_localization, &
+-                                      sweeps, out_each, restricted=restricted)
++                                      sweeps, out_each, restricted, tolerance)
+       ELSE
+          CALL jacobi_rot_para(weights, zij, vectors, para_env, max_iter, eps_localization, &
+-                              sweeps, out_each, target_time, start_time, restricted=restricted)
++                              sweeps, out_each, target_time, start_time, restricted, tolerance)
+       END IF
++      converged = tolerance < eps_localization
+ 
+    END SUBROUTINE jacobi_rotations
+ 
+@@ -312,9 +317,10 @@ CONTAINS
+ !> \param sweeps ...
+ !> \param out_each ...
+ !> \param restricted ...
++!> \param tolerance Final localization gradient norm
+ ! **************************************************************************************************
+    SUBROUTINE jacobi_rotations_serial(weights, zij, vectors, max_iter, eps_localization, sweeps, &
+-                                      out_each, restricted)
++                                      out_each, restricted, tolerance)
+       REAL(KIND=dp), INTENT(IN)                          :: weights(:)
+       TYPE(cp_fm_type), INTENT(IN)                       :: zij(:, :), vectors
+       INTEGER, INTENT(IN)                                :: max_iter
+@@ -322,13 +328,14 @@ CONTAINS
+       INTEGER                                            :: sweeps
+       INTEGER, INTENT(IN)                                :: out_each
+       INTEGER                                            :: restricted
++      REAL(dp), INTENT(OUT)                              :: tolerance
+ 
+       CHARACTER(LEN=*), PARAMETER :: routineN = 'jacobi_rotations_serial'
+ 
+       COMPLEX(KIND=dp), POINTER                          :: mii(:), mij(:), mjj(:)
+       INTEGER                                            :: dim2, handle, idim, istate, jstate, &
+                                                             nstate, unit_nr
+-      REAL(KIND=dp)                                      :: ct, st, t1, t2, theta, tolerance
++      REAL(KIND=dp)                                      :: ct, st, t1, t2, theta
+       TYPE(cp_cfm_type)                                  :: c_rmat
+       TYPE(cp_cfm_type), ALLOCATABLE, DIMENSION(:)       :: c_zij
+       TYPE(cp_fm_type)                                   :: rmat
+@@ -571,12 +578,13 @@ CONTAINS
+ !> \param out_each ...
+ !> \param nextra ...
+ !> \param do_cg ...
++!> \param converged Whether the localization tolerance was reached
+ !> \param nmo ...
+ !> \param vectors_2 ...
+ !> \param mos_guess ...
+ ! **************************************************************************************************
+    SUBROUTINE jacobi_cg_edf_ls(para_env, weights, zij, vectors, max_iter, eps_localization, &
+-                               iter, out_each, nextra, do_cg, nmo, vectors_2, mos_guess)
++                               iter, out_each, nextra, do_cg, converged, nmo, vectors_2, mos_guess)
+       TYPE(mp_para_env_type), POINTER                    :: para_env
+       REAL(KIND=dp), INTENT(IN)                          :: weights(:)
+       TYPE(cp_fm_type), INTENT(IN)                       :: zij(:, :), vectors
+@@ -585,6 +593,7 @@ CONTAINS
+       INTEGER                                            :: iter
+       INTEGER, INTENT(IN)                                :: out_each, nextra
+       LOGICAL, INTENT(IN)                                :: do_cg
++      LOGICAL, INTENT(OUT)                               :: converged
+       INTEGER, INTENT(IN), OPTIONAL                      :: nmo
+       TYPE(cp_fm_type), INTENT(IN), OPTIONAL             :: vectors_2, mos_guess
+ 
+@@ -1165,6 +1174,7 @@ CONTAINS
+          END IF ! nextra > 0
+ 
+       END DO ! iteration
++      converged = mintol < eps_localization
+ 
+       IF ((unit_nr > 0) .AND. (iter == max_iter)) THEN
+          WRITE (unit_nr, '(T4,A,T4,A)') "Min. Itr.", "Min. Tol."
+@@ -1766,13 +1776,15 @@ CONTAINS
+ !> \param max_iter ...
+ !> \param eps_localization ...
+ !> \param iterations ...
++!> \param converged Whether the localization tolerance was reached
+ ! **************************************************************************************************
+-   SUBROUTINE direct_mini(weights, zij, vectors, max_iter, eps_localization, iterations)
++   SUBROUTINE direct_mini(weights, zij, vectors, max_iter, eps_localization, iterations, converged)
+       REAL(KIND=dp), INTENT(IN)                          :: weights(:)
+       TYPE(cp_fm_type), INTENT(IN)                       :: zij(:, :), vectors
+       INTEGER, INTENT(IN)                                :: max_iter
+       REAL(KIND=dp), INTENT(IN)                          :: eps_localization
+       INTEGER                                            :: iterations
++      LOGICAL, INTENT(OUT)                               :: converged
+ 
+       CHARACTER(LEN=*), PARAMETER                        :: routineN = 'direct_mini'
+       COMPLEX(KIND=dp), PARAMETER                        :: cone = (1.0_dp, 0.0_dp), &
+@@ -1959,7 +1971,8 @@ CONTAINS
+                WRITE (output_unit, '(T5,I10,T18,I10,T31,2F20.6,F10.3)') line_searches, Iterations, Omega, tol, ds_min
+                CALL m_flush(output_unit)
+             END IF
+-            IF (tol < eps_localization .OR. iterations > max_iter) EXIT
++            converged = tol < eps_localization
++            IF (converged .OR. iterations > max_iter) EXIT
+ 
+             IF (.TRUE.) THEN ! do conjugate gradient CG
+                CALL cp_fm_trace(matrix_G, matrix_G_old, normg_cross)
+@@ -2160,12 +2173,13 @@ CONTAINS
+ !> \param target_time ...
+ !> \param start_time ...
+ !> \param restricted ...
++!> \param tolerance Final localization gradient norm
+ !> \par History
+ !>      use allgather for improved performance
+ !> \author MI (11.2009)
+ ! **************************************************************************************************
+    SUBROUTINE jacobi_rot_para(weights, zij, vectors, para_env, max_iter, eps_localization, &
+-                              sweeps, out_each, target_time, start_time, restricted)
++                              sweeps, out_each, target_time, start_time, restricted, tolerance)
+ 
+       REAL(KIND=dp), INTENT(IN)                          :: weights(:)
+       TYPE(cp_fm_type), INTENT(IN)                       :: zij(:, :), vectors
+@@ -2176,6 +2190,7 @@ CONTAINS
+       INTEGER, INTENT(IN)                                :: out_each
+       REAL(dp)                                           :: target_time, start_time
+       INTEGER                                            :: restricted
++      REAL(dp), INTENT(OUT)                              :: tolerance
+ 
+       CHARACTER(LEN=*), PARAMETER                        :: routineN = 'jacobi_rot_para'
+ 
+@@ -2246,7 +2261,7 @@ CONTAINS
+       ALLOCATE (rotmat(nstate, 2*nblock_max))
+ 
+       CALL jacobi_rot_para_core(weights, para_env, max_iter, sweeps, out_each, dim2, nstate, nblock_max, ns_bound, &
+-                                cz_ij_loc, rotmat, output_unit, eps_localization=eps_localization, &
++                                cz_ij_loc, rotmat, output_unit, tol_out=tolerance, eps_localization=eps_localization, &
+                                 target_time=target_time, start_time=start_time)
+ 
+       ilow1 = ns_bound(para_env%mepos, 1)
+@@ -2531,15 +2546,8 @@ CONTAINS
+          WRITE (output_unit, '(T20,A12,T32, A22,T60, A12,A8 )') "Iteration", "Functional", "Tolerance", " Time "
+       END IF
+ 
+-      DO lsweep = 1, max_iter + 1
++      DO lsweep = 1, max_iter
+          sweeps = lsweep
+-         IF (sweeps == max_iter + 1) THEN
+-            IF (output_unit > 0) THEN
+-               WRITE (output_unit, *) ' LOCALIZATION! loop did not converge within the maximum number of iterations.'
+-               WRITE (output_unit, *) '               Present  Max. gradient = ', tolerance
+-            END IF
+-            EXIT
+-         END IF
+          t1 = m_walltime()
+ 
+          DO iperm = 1, nperm
+@@ -2860,7 +2868,6 @@ CONTAINS
+ 
+          CALL para_env%max(gmax)
+          tolerance = gmax
+-         IF (PRESENT(tol_out)) tol_out = tolerance
+ 
+          func = 0.0_dp
+          DO i = ns_bound(para_env%mepos, 1), ns_bound(para_env%mepos, 2)
+@@ -2887,6 +2894,7 @@ CONTAINS
+          END IF
+ 
+       END DO ! lsweep
++      IF (PRESENT(tol_out)) tol_out = tolerance
+ 
+       ! buffer for message passing
+       DEALLOCATE (rmat_recv_all)

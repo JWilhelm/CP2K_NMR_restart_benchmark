@@ -22,6 +22,9 @@ Liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR), NO2 and NO (EPR); all
 * `other_preconditioners`: formaldehyde, `EPS 1.0E-10`, with three preconditioners, current CP2K master and the pull request on `FULL_ALL`. Only `FULL_ALL` changes.
 * `restart_regtest`: the CP2K regtest `regtest-nmr-4/ch4-gapw-restart-1` with and without the pull request on the restart files.
 * `regtests_run_time.txt`: run times of the changed regtests.
+* `patch_of_Growl1234`: the patch `cp2k-linres-restart.patch` of Growl1234 (cp2k/cp2k#7282), without its regtests. Three molecules restarted with unchanged input, and the regtest
+  `regtest-nmr-4/h2o-no2-states-1_rst` as it was before cp2k/cp2k#7604, in which six sets of random signs of the orbitals were set in the restarted run (`change_signs_for_the_test.diff`).
+* `quartz`: NMR of quartz (72 atoms), 1 and 4 nodes with 128 cores each.
 * `regtests_converged.txt`, `regtests_epr_converged.txt`: values of the CP2K regtests as they are (`asis`) and with a converged solver
   (`regtest-nmr-5/h2o-gapw-4` before its input was changed in cp2k/cp2k#7611).
 * `table_and_figures.py` writes the tables and draws the figures; `scripts`: scripts of the runs.

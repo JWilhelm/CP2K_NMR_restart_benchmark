@@ -1,0 +1,40 @@
+--- a/src/qs_linres_methods.F
++++ b/src/qs_linres_methods.F
+@@ -152,6 +152,37 @@
+          CALL get_mo_set(mo_set=mos(ispin), mo_coeff=mo_coeff)
+          CALL cp_fm_create(mos_localized(ispin), mo_coeff%matrix_struct)
+          CALL cp_fm_to_fm(mo_coeff, mos_localized(ispin))
++         BLOCK
++            CHARACTER(LEN=20) :: seed_string
++            INTEGER :: ia, ib, nao_t, nmo_t, nseed, seed_value
++            REAL(dp) :: angle, ca, sa
++            REAL(dp), ALLOCATABLE :: cmat(:, :), va(:)
++            CALL GET_ENVIRONMENT_VARIABLE("CP2K_TEST_ROTATE", seed_string)
++            IF (LEN_TRIM(seed_string) > 0) THEN
++               READ (seed_string, *) seed_value
++               CALL RANDOM_SEED(SIZE=nseed)
++               CALL RANDOM_SEED(PUT=[(seed_value*1000 + 17*ia + ispin, ia=1, nseed)])
++               CALL cp_fm_get_info(mo_coeff, nrow_global=nao_t, ncol_global=nmo_t)
++               ALLOCATE (cmat(nao_t, nmo_t), va(nao_t))
++               CALL cp_fm_get_submatrix(mo_coeff, cmat)
++               ! negative seed: only random signs, as from another eigensolver
++               DO ia = 1, nmo_t
++                  CALL RANDOM_NUMBER(angle)
++                  IF (angle > 0.5_dp) cmat(:, ia) = -cmat(:, ia)
++               END DO
++               IF (seed_value < 0) nmo_t = 0
++               DO ia = 1, nmo_t
++                  DO ib = ia + 1, nmo_t
++                     CALL RANDOM_NUMBER(angle)
++                     ca = COS(6.283185307_dp*angle); sa = SIN(6.283185307_dp*angle)
++                     va = cmat(:, ia)
++                     cmat(:, ia) = ca*va + sa*cmat(:, ib)
++                     cmat(:, ib) = -sa*va + ca*cmat(:, ib)
++                  END DO
++               END DO
++               CALL cp_fm_set_submatrix(mos_localized(ispin), cmat)
++            END IF
++         END BLOCK
+       END DO
+ 
+       nmoloc(1:2) = 0
