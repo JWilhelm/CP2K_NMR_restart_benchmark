@@ -1,0 +1,108 @@
+CRAZY    -         MAX_ITER 0     ranks 1 first_commit_only| Crazy Wannier localization not converged after      1;converged in      0 iterations;
+CRAZY    -         MAX_ITER 0     ranks 1 this_pull_request| Crazy Wannier localization not converged after      1;not converged after      0 iterations;
+CRAZY    -         MAX_ITER 0     ranks 3 first_commit_only| Crazy Wannier localization not converged after      1;LOCALIZATION! loop did not converge within the maximum number of iterations.;
+CRAZY    -         MAX_ITER 0     ranks 3 this_pull_request| Crazy Wannier localization not converged after      1;LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      0 iterations;
+CRAZY    -         MAX_ITER 2     ranks 1 first_commit_only| Crazy Wannier localization not converged after      2;converged in      2 iterations;
+CRAZY    -         MAX_ITER 2     ranks 1 this_pull_request| Crazy Wannier localization not converged after      2;not converged after      2 iterations;
+CRAZY    -         MAX_ITER 2     ranks 3 first_commit_only| Crazy Wannier localization not converged after      2;LOCALIZATION! loop did not converge within the maximum number of iterations.;
+CRAZY    -         MAX_ITER 2     ranks 3 this_pull_request| Crazy Wannier localization not converged after      2;LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      2 iterations;
+CRAZY    -         MAX_ITER 5000  ranks 1 first_commit_only| converged in     22 iterations;
+CRAZY    -         MAX_ITER 5000  ranks 1 this_pull_request| converged in     22 iterations;
+CRAZY    -         MAX_ITER 5000  ranks 3 first_commit_only| converged in     22 iterations;
+CRAZY    -         MAX_ITER 5000  ranks 3 this_pull_request| converged in     22 iterations;
+CRAZY    nofall    MAX_ITER 0     ranks 1 first_commit_only| Crazy Wannier localization not converged after      1;
+CRAZY    nofall    MAX_ITER 0     ranks 1 this_pull_request| Crazy Wannier localization not converged after      1;not converged after      1 iterations;
+CRAZY    nofall    MAX_ITER 0     ranks 3 first_commit_only| Crazy Wannier localization not converged after      1;
+CRAZY    nofall    MAX_ITER 0     ranks 3 this_pull_request| Crazy Wannier localization not converged after      1;not converged after      1 iterations;
+CRAZY    nofall    MAX_ITER 2     ranks 1 first_commit_only| Crazy Wannier localization not converged after      2;converged in      2 iterations;
+CRAZY    nofall    MAX_ITER 2     ranks 1 this_pull_request| Crazy Wannier localization not converged after      2;not converged after      2 iterations;
+CRAZY    nofall    MAX_ITER 2     ranks 3 first_commit_only| Crazy Wannier localization not converged after      2;converged in      2 iterations;
+CRAZY    nofall    MAX_ITER 2     ranks 3 this_pull_request| Crazy Wannier localization not converged after      2;not converged after      2 iterations;
+CRAZY    nofall    MAX_ITER 5000  ranks 1 first_commit_only| converged in     22 iterations;
+CRAZY    nofall    MAX_ITER 5000  ranks 1 this_pull_request| converged in     22 iterations;
+CRAZY    nofall    MAX_ITER 5000  ranks 3 first_commit_only| converged in     22 iterations;
+CRAZY    nofall    MAX_ITER 5000  ranks 3 this_pull_request| converged in     22 iterations;
+DIRECT   -         MAX_ITER 0     ranks 1 first_commit_only| 
+DIRECT   -         MAX_ITER 0     ranks 1 this_pull_request| not converged after      1 iterations;
+DIRECT   -         MAX_ITER 0     ranks 3 first_commit_only| 
+DIRECT   -         MAX_ITER 0     ranks 3 this_pull_request| not converged after      1 iterations;
+DIRECT   -         MAX_ITER 2     ranks 1 first_commit_only| 
+DIRECT   -         MAX_ITER 2     ranks 1 this_pull_request| not converged after     24 iterations;
+DIRECT   -         MAX_ITER 2     ranks 3 first_commit_only| 
+DIRECT   -         MAX_ITER 2     ranks 3 this_pull_request| not converged after     24 iterations;
+DIRECT   -         MAX_ITER 5000  ranks 1 first_commit_only| converged in   1296 iterations;
+DIRECT   -         MAX_ITER 5000  ranks 1 this_pull_request| converged in   1296 iterations;
+DIRECT   -         MAX_ITER 5000  ranks 3 first_commit_only| converged in   1286 iterations;
+DIRECT   -         MAX_ITER 5000  ranks 3 this_pull_request| converged in   1291 iterations;
+GAPO     mixed     MAX_ITER 0     ranks 1 first_commit_only| Min. Tol.;converged in      0 iterations;
+GAPO     mixed     MAX_ITER 0     ranks 1 this_pull_request| Min. Tol.;not converged after      0 iterations;
+GAPO     mixed     MAX_ITER 0     ranks 3 first_commit_only| Min. Tol.;converged in      0 iterations;
+GAPO     mixed     MAX_ITER 0     ranks 3 this_pull_request| Min. Tol.;not converged after      0 iterations;
+GAPO     mixed     MAX_ITER 2     ranks 1 first_commit_only| Min. Tol.;converged in      2 iterations;
+GAPO     mixed     MAX_ITER 2     ranks 1 this_pull_request| Min. Tol.;not converged after      2 iterations;
+GAPO     mixed     MAX_ITER 2     ranks 3 first_commit_only| Min. Tol.;converged in      2 iterations;
+GAPO     mixed     MAX_ITER 2     ranks 3 this_pull_request| Min. Tol.;not converged after      2 iterations;
+GAPO     mixed     MAX_ITER 5000  ranks 1 first_commit_only| converged in     13 iterations;
+GAPO     mixed     MAX_ITER 5000  ranks 1 this_pull_request| converged in     13 iterations;
+GAPO     mixed     MAX_ITER 5000  ranks 3 first_commit_only| converged in     12 iterations;
+GAPO     mixed     MAX_ITER 5000  ranks 3 this_pull_request| converged in     12 iterations;
+JACOBI   -         MAX_ITER 0     ranks 1 first_commit_only| converged in      0 iterations;
+JACOBI   -         MAX_ITER 0     ranks 1 this_pull_request| not converged after      0 iterations;
+JACOBI   -         MAX_ITER 0     ranks 3 first_commit_only| LOCALIZATION! loop did not converge within the maximum number of iterations.;
+JACOBI   -         MAX_ITER 0     ranks 3 this_pull_request| LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      0 iterations;
+JACOBI   -         MAX_ITER 2     ranks 1 first_commit_only| converged in      2 iterations;
+JACOBI   -         MAX_ITER 2     ranks 1 this_pull_request| not converged after      2 iterations;
+JACOBI   -         MAX_ITER 2     ranks 3 first_commit_only| LOCALIZATION! loop did not converge within the maximum number of iterations.;
+JACOBI   -         MAX_ITER 2     ranks 3 this_pull_request| LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      2 iterations;
+JACOBI   -         MAX_ITER 5000  ranks 1 first_commit_only| converged in     12 iterations;
+JACOBI   -         MAX_ITER 5000  ranks 1 this_pull_request| converged in     12 iterations;
+JACOBI   -         MAX_ITER 5000  ranks 3 first_commit_only| converged in     11 iterations;
+JACOBI   -         MAX_ITER 5000  ranks 3 this_pull_request| converged in     11 iterations;
+L1SD     -         MAX_ITER 0     ranks 1 first_commit_only| converged in      0 iterations;
+L1SD     -         MAX_ITER 0     ranks 1 this_pull_request| not converged after      0 iterations;
+L1SD     -         MAX_ITER 0     ranks 3 first_commit_only| converged in      0 iterations;
+L1SD     -         MAX_ITER 0     ranks 3 this_pull_request| not converged after      0 iterations;
+L1SD     -         MAX_ITER 2     ranks 1 first_commit_only| converged in      2 iterations;
+L1SD     -         MAX_ITER 2     ranks 1 this_pull_request| not converged after      2 iterations;
+L1SD     -         MAX_ITER 2     ranks 3 first_commit_only| converged in      2 iterations;
+L1SD     -         MAX_ITER 2     ranks 3 this_pull_request| not converged after      2 iterations;
+L1SD     -         MAX_ITER 5000  ranks 1 first_commit_only| converged in     28 iterations;
+L1SD     -         MAX_ITER 5000  ranks 1 this_pull_request| converged in     28 iterations;
+L1SD     -         MAX_ITER 5000  ranks 3 first_commit_only| converged in     28 iterations;
+L1SD     -         MAX_ITER 5000  ranks 3 this_pull_request| converged in     28 iterations;
+NONE     -         MAX_ITER 0     ranks 1 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 0     ranks 1 this_pull_request| 
+NONE     -         MAX_ITER 0     ranks 3 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 0     ranks 3 this_pull_request| 
+NONE     -         MAX_ITER 2     ranks 1 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 2     ranks 1 this_pull_request| 
+NONE     -         MAX_ITER 2     ranks 3 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 2     ranks 3 this_pull_request| 
+NONE     -         MAX_ITER 5000  ranks 1 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 5000  ranks 1 this_pull_request| 
+NONE     -         MAX_ITER 5000  ranks 3 first_commit_only| converged in      0 iterations;
+NONE     -         MAX_ITER 5000  ranks 3 this_pull_request| 
+SCDM     norefine  MAX_ITER 0     ranks 1 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 0     ranks 1 this_pull_request| 
+SCDM     norefine  MAX_ITER 0     ranks 3 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 0     ranks 3 this_pull_request| 
+SCDM     norefine  MAX_ITER 2     ranks 1 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 2     ranks 1 this_pull_request| 
+SCDM     norefine  MAX_ITER 2     ranks 3 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 2     ranks 3 this_pull_request| 
+SCDM     norefine  MAX_ITER 5000  ranks 1 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 5000  ranks 1 this_pull_request| 
+SCDM     norefine  MAX_ITER 5000  ranks 3 first_commit_only| converged in      0 iterations;
+SCDM     norefine  MAX_ITER 5000  ranks 3 this_pull_request| 
+SCDM     refine    MAX_ITER 0     ranks 1 first_commit_only| converged in      0 iterations;
+SCDM     refine    MAX_ITER 0     ranks 1 this_pull_request| not converged after      0 iterations;
+SCDM     refine    MAX_ITER 0     ranks 3 first_commit_only| LOCALIZATION! loop did not converge within the maximum number of iterations.;
+SCDM     refine    MAX_ITER 0     ranks 3 this_pull_request| LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      0 iterations;
+SCDM     refine    MAX_ITER 2     ranks 1 first_commit_only| converged in      2 iterations;
+SCDM     refine    MAX_ITER 2     ranks 1 this_pull_request| not converged after      2 iterations;
+SCDM     refine    MAX_ITER 2     ranks 3 first_commit_only| LOCALIZATION! loop did not converge within the maximum number of iterations.;
+SCDM     refine    MAX_ITER 2     ranks 3 this_pull_request| LOCALIZATION! loop did not converge within the maximum number of iterations.;not converged after      2 iterations;
+SCDM     refine    MAX_ITER 5000  ranks 1 first_commit_only| converged in     14 iterations;
+SCDM     refine    MAX_ITER 5000  ranks 1 this_pull_request| converged in     14 iterations;
+SCDM     refine    MAX_ITER 5000  ranks 3 first_commit_only| converged in     14 iterations;
+SCDM     refine    MAX_ITER 5000  ranks 3 this_pull_request| converged in     14 iterations;

@@ -20,7 +20,11 @@ Quartz (72 atoms, NMR), liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR
   iterations: `cases_34/table.md`. With the restart files alone three cases need more iterations than the current CP2K master, with both changes none.
 * `half_cell`: two H2O whose distance changes from just below to just above half the cell between the two runs, so that the nearest periodic image of an orbital center changes.
 * `other_preconditioners`: formaldehyde, `EPS 1.0E-10`, with three preconditioners, current CP2K master and the pull request on `FULL_ALL`. Only `FULL_ALL` changes.
-* `restart_regtest`: the CP2K regtest `regtest-nmr-4/ch4-gapw-restart-1` with and without the pull request on the restart files.
+* `restart_regtest`: the CP2K regtest `regtest-nmr-4/ch4-gapw-restart-1` with and without the pull request on the restart files. `RESTART_FILE_NAME` is once the full name
+  (`ch4-gapw-1-RESTART-nmr_p.lr`) and once the beginning of the names (`ch4-gapw-1-`). Sum of the shifts ("CheckSum Shifts"): with the pull request 332.896 ppm for both;
+  with the current CP2K master 358.904 ppm with the full name (no file is found) and 387.293 ppm with the beginning of the names.
+* `localization_message`: what CP2K prints at the end of the localization, for every method, `MAX_ITER` 0, 2 and 5000, 1 and 3 MPI ranks (two H₂O molecules); `table.txt`.
+  `first_commit_only` is the pull request without its second commit: the message is that of the current CP2K master.
 * `regtests_run_time.txt`: run times of the changed regtests.
 * `patch_of_Growl1234`: the patch `cp2k-linres-restart.patch` of Growl1234 (cp2k/cp2k#7282), without its regtests. Three molecules restarted with unchanged input, and the regtest
   `regtest-nmr-4/h2o-no2-states-1_rst` as it was before cp2k/cp2k#7604, in which six sets of random signs of the orbitals were set in the restarted run (`change_signs_for_the_test.diff`).
