@@ -78,7 +78,7 @@ def main():
             ("Restarted, this pull request", "{}/restart_files_restart")]
     colors = ["#7f8c8d", "#c0392b", "#1e8449"]
     fig, axes = plt.subplots(1, 2, figsize=(6.6, 3.0), constrained_layout=True)
-    for ax, column, unit, step, top, title in ((axes[0], 1, "Iterations of the linear response solver", 1000, 7000, "(a) Iterations"),
+    for ax, column, unit, step, top, title in ((axes[0], 1, "Iterations of the linear response solver", 2000, 8000, "(a) Iterations"),
                                                (axes[1], 2, "Total run time on 16 cores (s)", 50, 150, "(b) Run time")):
         bars(ax, [s[1] for s in systems], [(label, [read(r.format(s[0]))[column] for s in systems]) for label, r in runs],
              colors, unit, step, top)
