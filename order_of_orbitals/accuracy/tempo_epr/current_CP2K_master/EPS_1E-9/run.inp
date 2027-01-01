@@ -1,0 +1,131 @@
+&GLOBAL
+  PRINT_LEVEL LOW
+  PROJECT tempo
+  RUN_TYPE LINEAR_RESPONSE
+&END GLOBAL
+
+&FORCE_EVAL
+  METHOD QS
+  &DFT
+    MULTIPLICITY 2
+    LSD
+    BASIS_SET_FILE_NAME EMSL_BASIS_SETS
+    POTENTIAL_FILE_NAME POTENTIAL
+    &MGRID
+      CUTOFF 250
+    &END MGRID
+    &QS
+      EPS_DEFAULT 1.0E-12
+      METHOD GAPW
+    &END QS
+    &SCF
+      EPS_SCF 1.0E-7
+      MAX_SCF 60
+      SCF_GUESS RESTART
+      &OT
+        MINIMIZER DIIS
+        PRECONDITIONER FULL_ALL
+      &END OT
+      &OUTER_SCF
+        EPS_SCF 1.0E-7
+        MAX_SCF 5
+      &END OUTER_SCF
+    &END SCF
+    &XC
+      &XC_FUNCTIONAL BLYP
+      &END XC_FUNCTIONAL
+    &END XC
+  &END DFT
+  &PROPERTIES
+    &LINRES
+      EPS 1E-9
+      MAX_ITER 2000
+      PRECONDITIONER FULL_ALL
+      RESTART F
+      &CURRENT
+        GAUGE R_AND_STEP_FUNCTION
+        ORBITAL_CENTER WANNIER
+      &END CURRENT
+      &LOCALIZE
+        EPS_LOCALIZATION 1.0E-6
+        MAX_ITER 1000
+      &END LOCALIZE
+      &EPR
+        &PRINT
+          &G_TENSOR
+            &XC
+              &XC_FUNCTIONAL
+                &XALPHA
+                &END XALPHA
+              &END XC_FUNCTIONAL
+            &END XC
+          &END G_TENSOR
+        &END PRINT
+      &END EPR
+      &PRINT
+        &RESTART OFF
+        &END RESTART
+      &END PRINT
+    &END LINRES
+  &END PROPERTIES
+  &SUBSYS
+    &CELL
+      ABC 13.0 13.0 13.0
+    &END CELL
+    &COORD
+      N         7.4160370723        6.5019564805        6.6915675320
+      C         6.7153440125        7.8495743531        6.5543417187
+      C         5.2750221617        7.7631476974        7.1339600397
+      C         4.5036639963        6.5037755664        6.6919885330
+      C         5.2726024720        5.2475943787        7.1466235407
+      C         6.7138965252        5.1537551010        6.5708633752
+      O         8.6883469705        6.4989768513        6.4103008107
+      C         6.7110461277        8.2682057908        5.0547784317
+      H         7.7290067581        8.1713894450        4.6461494846
+      H         6.0307025560        7.6499461082        4.4475824628
+      H         6.3895205609        9.3194750078        4.9572115576
+      C         7.5502990268        8.8725847359        7.3663446028
+      H         8.5742606982        8.9348987119        6.9718653166
+      H         7.0785314670        9.8680923333        7.3077490602
+      H         7.6064184495        8.5758994893        8.4271921400
+      C         6.7112676357        4.7189566920        5.0758040751
+      H         6.3820799450        3.6692024849        4.9879926154
+      H         6.0374292906        5.3362855407        4.4604806117
+      H         7.7309430208        4.8039902498        4.6691325592
+      C         7.5460088512        4.1400072938        7.3974687035
+      H         7.0713905281        3.1451182637        7.3524076416
+      H         8.5699123567        4.0693508851        7.0042682599
+      H         7.6024922267        4.4514192062        8.4540782411
+      H         5.3357291597        7.7675214600        8.2388056377
+      H         4.7323155255        8.6811953920        6.8451102100
+      H         4.3553685387        6.4985722156        5.5970123547
+      H         3.4940958370        6.5069320774        7.1400838230
+      H         5.3310798625        5.2532585141        8.2515706833
+      H         4.7293307915        4.3276191557        6.8651282122
+    &END COORD
+    &KIND H
+      BASIS_SET 6-31Gx
+      LEBEDEV_GRID 50
+      POTENTIAL ALL
+      RADIAL_GRID 50
+    &END KIND
+    &KIND C
+      BASIS_SET 6-31Gx
+      LEBEDEV_GRID 50
+      POTENTIAL ALL
+      RADIAL_GRID 50
+    &END KIND
+    &KIND N
+      BASIS_SET 6-31Gx
+      LEBEDEV_GRID 50
+      POTENTIAL ALL
+      RADIAL_GRID 50
+    &END KIND
+    &KIND O
+      BASIS_SET 6-31Gx
+      LEBEDEV_GRID 50
+      POTENTIAL ALL
+      RADIAL_GRID 50
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

@@ -2,6 +2,8 @@
 
 Benchmark for a fix of [cp2k/cp2k#2425](https://github.com/cp2k/cp2k/issues/2425) (`PROPERTIES%LINRES%RESTART T`).
 
+Newer calculations on the order, signs and energies of the localized orbitals: [order_of_orbitals](order_of_orbitals).
+
 ## The error
 
 An NMR or EPR calculation solves the linear response of the occupied orbitals to three kinds of operators: the momentum

@@ -1,0 +1,16 @@
+regtest-epr-1/NO2-EPR-1 current_CP2K_master EPS 1.0E-11: -0.130226E-02 it 33 700 notconv 0 
+regtest-epr-1/NO2-EPR-1 current_CP2K_master EPS 1.0E-9: -0.130244E-02 it 33 597 notconv 0 
+regtest-epr-1/NO2-EPR-1 preconditioner EPS 1.0E-11: -0.130226E-02 it 33 498 notconv 0 
+regtest-epr-1/NO2-EPR-1 preconditioner EPS 1.0E-9: -0.130212E-02 it 33 410 notconv 0 
+regtest-epr-2/NO2-EPR-1 current_CP2K_master EPS 1.0E-11: -0.200425E-02 it 42 3567 notconv 0 
+regtest-epr-2/NO2-EPR-1 current_CP2K_master EPS 1.0E-9: -0.200471E-02 it 42 2790 notconv 0 
+regtest-epr-2/NO2-EPR-1 preconditioner EPS 1.0E-11: -0.200412E-02 it 42 687 notconv 0 
+regtest-epr-2/NO2-EPR-1 preconditioner EPS 1.0E-9: -0.200513E-02 it 42 568 notconv 0 
+regtest-epr-2/NO2-EPR-2 current_CP2K_master EPS 1.0E-11: 0.408391E-03 it 6 528 notconv 0 
+regtest-epr-2/NO2-EPR-2 current_CP2K_master EPS 1.0E-9: 0.409205E-03 it 6 426 notconv 0 
+regtest-epr-2/NO2-EPR-2 preconditioner EPS 1.0E-11: 0.408339E-03 it 6 98 notconv 0 
+regtest-epr-2/NO2-EPR-2 preconditioner EPS 1.0E-9: 0.408856E-03 it 6 82 notconv 0 
+regtest-epr-2/NO2-EPR-3 current_CP2K_master EPS 1.0E-11: 0.411409E-03 it 15 1250 notconv 0 
+regtest-epr-2/NO2-EPR-3 current_CP2K_master EPS 1.0E-9: 0.411974E-03 it 15 1005 notconv 0 
+regtest-epr-2/NO2-EPR-3 preconditioner EPS 1.0E-11: 0.411507E-03 it 15 238 notconv 0 
+regtest-epr-2/NO2-EPR-3 preconditioner EPS 1.0E-9: 0.411582E-03 it 15 201 notconv 0 

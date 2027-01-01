@@ -1,0 +1,29 @@
+ Shielding atom at atomic positions. # tensors printed      2                    
+     1O  O         -0.085207       0.006859       1.093581
+ SIGMA from SOFT J
+  XX =  -296.5913  XY =    -0.2269  XZ =    -6.1872
+  YX =    -0.2267  YY =  -296.1519  YZ =    14.4614
+  ZX =    -6.2163  ZY =    14.4609  ZZ =    91.9328
+ SIGMA from LOCAL J
+  XX =   105.6391  XY =    -0.1219  XZ =    -3.3140
+  YX =    -0.1216  YY =   105.8708  YZ =     7.7471
+  ZX =    -3.3292  ZY =     7.7463  ZZ =   313.6651
+ SIGMA TOTAL
+  XX =  -190.4941  XY =    -0.3488  XZ =    -9.5055
+  YX =    -0.3483  YY =  -189.8221  YZ =    22.2185
+  ZX =    -9.5498  ZY =    22.2171  ZZ =   406.3205
+  ISOTROPY =       8.6681  ANISOTROPY =     597.9470
+     2O  O         -0.049264      -0.076959      -1.157878
+ SIGMA from SOFT J
+  XX =  -296.4887  XY =    -0.2287  XZ =    -6.2154
+  YX =    -0.2272  YY =  -296.0826  YZ =    14.4409
+  ZX =    -6.1930  ZY =    14.4614  ZZ =    91.9343
+ SIGMA from LOCAL J
+  XX =   105.6937  XY =    -0.1217  XZ =    -3.3301
+  YX =    -0.1214  YY =   105.9126  YZ =     7.7354
+  ZX =    -3.3171  ZY =     7.7470  ZZ =   313.6672
+ SIGMA TOTAL
+  XX =  -190.3369  XY =    -0.3504  XZ =    -9.5498
+  YX =    -0.3486  YY =  -189.7111  YZ =    22.1864
+  ZX =    -9.5145  ZY =    22.2183  ZZ =   406.3242
+  ISOTROPY =       8.7587  ANISOTROPY =     597.8154
