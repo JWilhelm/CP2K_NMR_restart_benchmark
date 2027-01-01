@@ -11,7 +11,7 @@
 | h2o_dimer_gapw_0.05A | NMR | 0.0037 ppm | 0.0055 ppm | 0.0043 ppm | 387 / 391 | 387 / 476 | 357 / 347 |
 | h2o_dimer_gapw_same_geometry | NMR | 0.0040 ppm | 0.0083 ppm | 0.0004 ppm | 373 / 379 | 373 / 6 | 319 / 6 |
 | h2o_dimer_gapw_same_geometry_localized_orbitals_read | NMR | 0.0000 ppm | 0.0000 ppm | 0.0000 ppm | 466 / 6 | 466 / 6 | 319 / 6 |
-| h2o_dimer_gapw_stopped_in_dxp | NMR | 0.0000 ppm | 0.0004 ppm | 0.0006 ppm | 466 / 392 | 466 / 248 | 319 / 209 |
+| h2o_dimer_gapw_stopped_in_dxp | NMR | 0.0000 ppm | 0.0057 ppm | 0.0001 ppm | 466 / 392 | 466 / 168 | 319 / 125 |
 | h2o_dimer_gapw_two_molecules_0.05A | NMR | 0.0048 ppm | 0.0051 ppm | 0.0051 ppm | 545 / 567 | 545 / 530 | 545 / 530 |
 | h2o_gapw_0.01A | NMR | 0.0096 ppm | 0.0061 ppm | 0.0020 ppm | 198 / 200 | 198 / 182 | 166 / 158 |
 | h2o_gapw_0.05A | NMR | 0.0038 ppm | 0.0060 ppm | 0.0054 ppm | 194 / 196 | 194 / 187 | 171 / 165 |
@@ -24,9 +24,9 @@
 | h2o_gapw_issc_0.05A | SPINSPIN | 0.0000 Hz | 0.0000 Hz | 0.0000 Hz | 401 / 401 | 401 / 401 | 360 / 360 |
 | h2o_gapw_md | NMR | 0.0050 ppm | 0.0078 ppm | 0.0043 ppm | 585 / 591 | 585 / 557 | 510 / 494 |
 | h2o_gapw_polar_0.05A | POLAR | 0.0000 angstrom^3 | 0.0000 angstrom^3 | 0.0000 angstrom^3 | 32 / 32 | 32 / 32 | 28 / 28 |
-| h2o_gapw_same_geometry | NMR | 0.0062 ppm | 0.0050 ppm | 0.0017 ppm | 180 / 179 | 180 / 49 | 149 / 40 |
+| h2o_gapw_same_geometry | NMR | 0.0062 ppm | 0.0050 ppm | 0.0000 ppm | 180 / 179 | 180 / 6 | 149 / 6 |
 | h2o_gapw_same_geometry_localized_orbitals_read | NMR | 0.0000 ppm | 0.0000 ppm | 0.0000 ppm | 179 / 6 | 179 / 6 | 149 / 6 |
-| h2o_gapw_stopped_after_rxp_0.05A | NMR | 0.0049 ppm | 0.0050 ppm | 0.0039 ppm | 194 / 193 | 194 / 36 | 171 / 24 |
+| h2o_gapw_stopped_after_rxp_0.05A | NMR | 0.0049 ppm | 0.0050 ppm | 0.0039 ppm | 194 / 193 | 194 / 102 | 171 / 100 |
 | h2o_gpw_0.01A | NMR | 0.0041 ppm | 0.0043 ppm | 0.0110 ppm | 157 / 154 | 157 / 143 | 130 / 119 |
 | h2o_gpw_0.05A | NMR | 0.0035 ppm | 0.0038 ppm | 0.0089 ppm | 164 / 166 | 164 / 153 | 138 / 133 |
 | h2o_gpw_0.10A | NMR | 0.0046 ppm | 0.0059 ppm | 0.0017 ppm | 173 / 173 | 173 / 168 | 142 / 141 |

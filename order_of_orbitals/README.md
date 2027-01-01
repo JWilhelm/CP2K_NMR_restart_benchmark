@@ -19,5 +19,9 @@ Liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR), NO2 and NO (EPR); all
 * `cases_34`: the 34 test cases of this repository (moved atoms, molecular dynamics, other functional, other cell, stopped runs, ...), each with the largest error and the number of
   iterations: `cases_34/table.md`. With the restart files alone three cases need more iterations than the current CP2K master, with both changes none.
 * `half_cell`: two H2O whose distance changes from just below to just above half the cell between the two runs, so that the nearest periodic image of an orbital center changes.
-* `regtests_converged.txt`, `regtests_epr_converged.txt`: values of the CP2K regtests as they are (`asis`) and with a converged solver.
+* `other_preconditioners`: formaldehyde, `EPS 1.0E-10`, with three preconditioners, current CP2K master and the pull request on `FULL_ALL`. Only `FULL_ALL` changes.
+* `restart_regtest`: the CP2K regtest `regtest-nmr-4/ch4-gapw-restart-1` with and without the pull request on the restart files.
+* `regtests_run_time.txt`: run times of the changed regtests.
+* `regtests_converged.txt`, `regtests_epr_converged.txt`: values of the CP2K regtests as they are (`asis`) and with a converged solver
+  (`regtest-nmr-5/h2o-gapw-4` before its input was changed in cp2k/cp2k#7611).
 * `table_and_figures.py` writes the tables and draws the figures; `scripts`: scripts of the runs.

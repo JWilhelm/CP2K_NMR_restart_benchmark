@@ -1,0 +1,6 @@
+Run time in s, the slowest of ten runs, 2 MPI ranks x 2 threads, login node of Noctua 2
+regtest                                          current CP2K master   pull request
+regtest-nmr-4/ch4-gapw-restart-1 (restart files)               1.165          0.979
+regtest-nmr-4/o2-gapw-uks-restart-1 (restart files)            3.303          3.150
+regtest-debug-1/h2o_periodic (preconditioner)                  4.257          4.233
+regtest-debug-2/h2o_lri (preconditioner)                       3.374          3.613
