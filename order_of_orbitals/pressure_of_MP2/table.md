@@ -1,4 +1,4 @@
-Pressure (1/3 trace of the stress, bar) and iterations of the solver for the two regtests `H2O_dh_stress` (one H2O, SOS-MP2 with low scaling, `EPS_SCF 1.0E-8`) at different `EPS_CONV` of `&CPHF`.
+Pressure (1/3 trace of the stress, bar) and iterations of the solver for the two regtests `H2O_dh_stress` (one H2O; the first SOS-MP2, the second RPA, both with low scaling, `EPS_SCF 1.0E-8`) at different `EPS_CONV` of `&CPHF`.
 
 | regtest | EPS_CONV | current CP2K master: pressure | iterations | preconditioner: pressure | iterations |
 |---|---|---|---|---|---|
