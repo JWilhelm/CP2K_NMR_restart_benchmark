@@ -8,7 +8,7 @@ Calculations for two pull requests to CP2K (`PROPERTIES%LINRES`). Names of the f
 
 ## Systems
 
-Liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR), NO2 and NO (EPR); all electrons (GAPW), BLYP, `EPS 1.0E-6` in LINRES unless given. Inputs: `inputs`.
+Quartz (72 atoms, NMR), liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR), NO2 and NO (EPR); all electrons (GAPW), BLYP, `EPS 1.0E-6` in LINRES unless given. Inputs: `inputs`.
 
 ## Folders
 
@@ -25,6 +25,7 @@ Liquid water (32 H2O, NMR), TEMPO radical (29 atoms, EPR), NO2 and NO (EPR); all
 * `patch_of_Growl1234`: the patch `cp2k-linres-restart.patch` of Growl1234 (cp2k/cp2k#7282), without its regtests. Three molecules restarted with unchanged input, and the regtest
   `regtest-nmr-4/h2o-no2-states-1_rst` as it was before cp2k/cp2k#7604, in which six sets of random signs of the orbitals were set in the restarted run (`change_signs_for_the_test.diff`).
 * `pressure_of_MP2`: the solver is also used for the forces and the stress of MP2, RPA and TDDFT; here the two regtests `H2O_dh_stress`, whose reference values change. Table: `table.md`.
+* `forces_of_RPA_32_H2O`: forces of RPA with low scaling, 32 H2O, two values of `EPS_CONV`; both versions give the same forces.
 * `quartz`: NMR of quartz (72 atoms), 1 and 4 nodes with 128 cores each. `restart_files_*_restart`: the localization stops at `MAX_ITER` without convergence, so the second run has other orbitals and the files are not used.
 * `regtests_converged.txt`, `regtests_epr_converged.txt`: values of the CP2K regtests as they are (`asis`) and with a converged solver
   (`regtest-nmr-5/h2o-gapw-4` before its input was changed in cp2k/cp2k#7611).
